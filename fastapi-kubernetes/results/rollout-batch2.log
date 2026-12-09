@@ -1,0 +1,20 @@
+### prestop run3 keepalive (settled)
+rollout took 43s
+  Success rate:	100.00%
+  Total:	90007.5699 ms
+  Requests/sec:	200.0832
+Status code distribution:
+  [200] 18000 responses
+
+Error distribution:
+  [9] aborted due to deadline
+### prestop run4 keepalive (settled)
+rollout took 44s
+  Success rate:	100.00%
+  Total:	90001.6345 ms
+  Requests/sec:	200.0186
+Status code distribution:
+  [200] 18000 responses
+
+Error distribution:
+  [2] aborted due to deadline

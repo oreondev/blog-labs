@@ -1,0 +1,16 @@
+pip	cold	30.8	rc=0	180880582
+pip	nochange	2.2	rc=0	180880582
+pip	code-change	2.1	rc=0	180880621
+pip	add-dep	33.6	rc=0	181914058
+pip-cache	cold	162.2	rc=0	167821015
+pip-cache	nochange	3.2	rc=0	167821015
+pip-cache	code-change	1.7	rc=0	167821054
+pip-cache	add-dep	16.5	rc=0	168160631
+pip	cold	247.6	rc=0	180880577
+pip	nochange	4.2	rc=0	180880577
+pip	code-change	1.8	rc=0	180880616
+pip	add-dep	202.4	rc=0	181914036
+pip-cache	cold	301.5	rc=0	167821015
+pip-cache	nochange	3.4	rc=0	167821015
+pip-cache	code-change	1.6	rc=0	167821054
+pip-cache	add-dep	16.6	rc=0	168160631

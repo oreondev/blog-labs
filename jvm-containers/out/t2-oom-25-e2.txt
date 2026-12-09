@@ -1,0 +1,3 @@
+=== JDK 25 oom-e2 512m MaxRAMPercentage=75 InitialRAMPercentage=75 AlwaysPreTouch DirectHog
+maxMemory(MiB)=371
+ExitCode=137 OOMKilled=true

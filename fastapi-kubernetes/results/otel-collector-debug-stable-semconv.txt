@@ -1,0 +1,494 @@
+2026-12-09T01:29:26.307Z	info	Metrics	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "metrics", "resource metrics": 2, "metrics": 6, "data points": 6}
+2026-12-09T01:29:26.307Z	info	ResourceMetrics #0
+Resource SchemaURL: 
+Resource attributes:
+     -> telemetry.sdk.language: Str(python)
+     -> telemetry.sdk.name: Str(opentelemetry)
+     -> telemetry.sdk.version: Str(1.46.1)
+     -> service.instance.id: Str(ff784bcb-ac4f-4008-8bbc-121c41fad41b)
+     -> deployment.environment.name: Str(lab)
+     -> service.name: Str(fastapi-demo)
+     -> telemetry.auto.version: Str(0.67b1)
+ScopeMetrics #0
+ScopeMetrics SchemaURL: https://opentelemetry.io/schemas/1.11.0
+InstrumentationScope opentelemetry.instrumentation.fastapi 0.67b1
+Metric #0
+Descriptor:
+     -> Name: http.server.active_requests
+     -> Description: Number of active HTTP server requests.
+     -> Unit: {request}
+     -> DataType: Sum
+     -> IsMonotonic: false
+     -> AggregationTemporality: Cumulative
+NumberDataPoints #0
+Data point attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.72:8000)
+     -> http.flavor: Str(1.1)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+StartTimestamp: 2026-12-09 01:26:51.747112014 +0000 UTC
+Timestamp: 2026-12-09 01:29:26.145463126 +0000 UTC
+Value: 0
+Metric #1
+Descriptor:
+     -> Name: http.server.duration
+     -> Description: Measures the duration of inbound HTTP requests.
+     -> Unit: ms
+     -> DataType: Histogram
+     -> AggregationTemporality: Cumulative
+HistogramDataPoints #0
+Data point attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.72:8000)
+     -> net.host.port: Int(8000)
+     -> http.flavor: Str(1.1)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+     -> http.status_code: Int(200)
+     -> http.target: Str(/)
+StartTimestamp: 2026-12-09 01:26:51.748595741 +0000 UTC
+Timestamp: 2026-12-09 01:29:26.145463126 +0000 UTC
+Count: 1
+Sum: 2.000000
+Min: 2.000000
+Max: 2.000000
+ExplicitBounds #0: 0.000000
+ExplicitBounds #1: 5.000000
+ExplicitBounds #2: 10.000000
+ExplicitBounds #3: 25.000000
+ExplicitBounds #4: 50.000000
+ExplicitBounds #5: 75.000000
+ExplicitBounds #6: 100.000000
+ExplicitBounds #7: 250.000000
+ExplicitBounds #8: 500.000000
+ExplicitBounds #9: 750.000000
+ExplicitBounds #10: 1000.000000
+ExplicitBounds #11: 2500.000000
+ExplicitBounds #12: 5000.000000
+ExplicitBounds #13: 7500.000000
+ExplicitBounds #14: 10000.000000
+Buckets #0, Count: 0
+Buckets #1, Count: 1
+Buckets #2, Count: 0
+Buckets #3, Count: 0
+Buckets #4, Count: 0
+Buckets #5, Count: 0
+Buckets #6, Count: 0
+Buckets #7, Count: 0
+Buckets #8, Count: 0
+Buckets #9, Count: 0
+Buckets #10, Count: 0
+Buckets #11, Count: 0
+Buckets #12, Count: 0
+Buckets #13, Count: 0
+Buckets #14, Count: 0
+Buckets #15, Count: 0
+Metric #2
+Descriptor:
+     -> Name: http.server.response.size
+     -> Description: measures the size of HTTP response messages (compressed).
+     -> Unit: By
+     -> DataType: Histogram
+     -> AggregationTemporality: Cumulative
+HistogramDataPoints #0
+Data point attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.72:8000)
+     -> net.host.port: Int(8000)
+     -> http.flavor: Str(1.1)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+     -> http.status_code: Int(200)
+     -> http.target: Str(/)
+StartTimestamp: 2026-12-09 01:26:51.748856573 +0000 UTC
+Timestamp: 2026-12-09 01:29:26.145463126 +0000 UTC
+Count: 1
+Sum: 68.000000
+Min: 68.000000
+Max: 68.000000
+ExplicitBounds #0: 0.000000
+ExplicitBounds #1: 5.000000
+ExplicitBounds #2: 10.000000
+ExplicitBounds #3: 25.000000
+ExplicitBounds #4: 50.000000
+ExplicitBounds #5: 75.000000
+ExplicitBounds #6: 100.000000
+ExplicitBounds #7: 250.000000
+ExplicitBounds #8: 500.000000
+ExplicitBounds #9: 750.000000
+ExplicitBounds #10: 1000.000000
+ExplicitBounds #11: 2500.000000
+ExplicitBounds #12: 5000.000000
+ExplicitBounds #13: 7500.000000
+ExplicitBounds #14: 10000.000000
+Buckets #0, Count: 0
+Buckets #1, Count: 0
+Buckets #2, Count: 0
+Buckets #3, Count: 0
+Buckets #4, Count: 0
+Buckets #5, Count: 1
+Buckets #6, Count: 0
+Buckets #7, Count: 0
+Buckets #8, Count: 0
+Buckets #9, Count: 0
+Buckets #10, Count: 0
+Buckets #11, Count: 0
+Buckets #12, Count: 0
+Buckets #13, Count: 0
+Buckets #14, Count: 0
+Buckets #15, Count: 0
+ResourceMetrics #1
+Resource SchemaURL: 
+Resource attributes:
+     -> telemetry.sdk.language: Str(python)
+     -> telemetry.sdk.name: Str(opentelemetry)
+     -> telemetry.sdk.version: Str(1.46.1)
+     -> service.instance.id: Str(abcb3d70-6cfd-42ab-a2cc-8e6f3d2f646e)
+     -> deployment.environment.name: Str(lab)
+     -> service.name: Str(fastapi-demo)
+     -> telemetry.auto.version: Str(0.67b1)
+ScopeMetrics #0
+ScopeMetrics SchemaURL: https://opentelemetry.io/schemas/1.11.0
+InstrumentationScope opentelemetry.instrumentation.fastapi 0.67b1
+Metric #0
+Descriptor:
+     -> Name: http.server.active_requests
+     -> Description: Number of active HTTP server requests.
+     -> Unit: {request}
+     -> DataType: Sum
+     -> IsMonotonic: false
+     -> AggregationTemporality: Cumulative
+NumberDataPoints #0
+Data point attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.75:8000)
+     -> http.flavor: Str(1.1)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+StartTimestamp: 2026-12-09 01:26:51.762277307 +0000 UTC
+Timestamp: 2026-12-09 01:29:26.249612432 +0000 UTC
+Value: 0
+Metric #1
+Descriptor:
+     -> Name: http.server.duration
+     -> Description: Measures the duration of inbound HTTP requests.
+     -> Unit: ms
+     -> DataType: Histogram
+     -> AggregationTemporality: Cumulative
+HistogramDataPoints #0
+Data point attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.75:8000)
+     -> net.host.port: Int(8000)
+     -> http.flavor: Str(1.1)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+     -> http.status_code: Int(200)
+     -> http.target: Str(/work)
+StartTimestamp: 2026-12-09 01:26:51.765005531 +0000 UTC
+Timestamp: 2026-12-09 01:29:26.249612432 +0000 UTC
+Count: 1
+Sum: 3.000000
+Min: 3.000000
+Max: 3.000000
+ExplicitBounds #0: 0.000000
+ExplicitBounds #1: 5.000000
+ExplicitBounds #2: 10.000000
+ExplicitBounds #3: 25.000000
+ExplicitBounds #4: 50.000000
+ExplicitBounds #5: 75.000000
+ExplicitBounds #6: 100.000000
+ExplicitBounds #7: 250.000000
+ExplicitBounds #8: 500.000000
+ExplicitBounds #9: 750.000000
+ExplicitBounds #10: 1000.000000
+ExplicitBounds #11: 2500.000000
+ExplicitBounds #12: 5000.000000
+ExplicitBounds #13: 7500.000000
+ExplicitBounds #14: 10000.000000
+Buckets #0, Count: 0
+Buckets #1, Count: 1
+Buckets #2, Count: 0
+Buckets #3, Count: 0
+Buckets #4, Count: 0
+Buckets #5, Count: 0
+Buckets #6, Count: 0
+Buckets #7, Count: 0
+Buckets #8, Count: 0
+Buckets #9, Count: 0
+Buckets #10, Count: 0
+Buckets #11, Count: 0
+Buckets #12, Count: 0
+Buckets #13, Count: 0
+Buckets #14, Count: 0
+Buckets #15, Count: 0
+Metric #2
+Descriptor:
+     -> Name: http.server.response.size
+     -> Description: measures the size of HTTP response messages (compressed).
+     -> Unit: By
+     -> DataType: Histogram
+     -> AggregationTemporality: Cumulative
+HistogramDataPoints #0
+Data point attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.75:8000)
+     -> net.host.port: Int(8000)
+     -> http.flavor: Str(1.1)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+     -> http.status_code: Int(200)
+     -> http.target: Str(/work)
+StartTimestamp: 2026-12-09 01:26:51.765146957 +0000 UTC
+Timestamp: 2026-12-09 01:29:26.249612432 +0000 UTC
+Count: 1
+Sum: 43.000000
+Min: 43.000000
+Max: 43.000000
+ExplicitBounds #0: 0.000000
+ExplicitBounds #1: 5.000000
+ExplicitBounds #2: 10.000000
+ExplicitBounds #3: 25.000000
+ExplicitBounds #4: 50.000000
+ExplicitBounds #5: 75.000000
+ExplicitBounds #6: 100.000000
+ExplicitBounds #7: 250.000000
+ExplicitBounds #8: 500.000000
+ExplicitBounds #9: 750.000000
+ExplicitBounds #10: 1000.000000
+ExplicitBounds #11: 2500.000000
+ExplicitBounds #12: 5000.000000
+ExplicitBounds #13: 7500.000000
+ExplicitBounds #14: 10000.000000
+Buckets #0, Count: 0
+Buckets #1, Count: 0
+Buckets #2, Count: 0
+Buckets #3, Count: 0
+Buckets #4, Count: 1
+Buckets #5, Count: 0
+Buckets #6, Count: 0
+Buckets #7, Count: 0
+Buckets #8, Count: 0
+Buckets #9, Count: 0
+Buckets #10, Count: 0
+Buckets #11, Count: 0
+Buckets #12, Count: 0
+Buckets #13, Count: 0
+Buckets #14, Count: 0
+Buckets #15, Count: 0
+	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "metrics"}
+2026-12-09T01:29:40.939Z	info	Traces	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "traces", "resource spans": 1, "spans": 3}
+2026-12-09T01:29:40.939Z	info	ResourceSpans #0
+Resource SchemaURL: 
+Resource attributes:
+     -> telemetry.sdk.language: Str(python)
+     -> telemetry.sdk.name: Str(opentelemetry)
+     -> telemetry.sdk.version: Str(1.46.1)
+     -> service.instance.id: Str(eeb0c6b1-f733-4146-a896-7ef53cdd1cf6)
+     -> deployment.environment.name: Str(lab)
+     -> service.name: Str(fastapi-demo)
+     -> telemetry.auto.version: Str(0.67b1)
+ScopeSpans #0
+ScopeSpans SchemaURL: https://opentelemetry.io/schemas/1.21.0
+InstrumentationScope opentelemetry.instrumentation.fastapi 0.67b1
+Span #0
+    Trace ID       : 7aae19bd3710058ad36c417edb33a943
+    Parent ID      : e80fd8a418fd3c61
+    ID             : 318ef83530f3cdcf
+    Name           : GET /work http send
+    Kind           : Internal
+    Start time     : 2026-12-09 01:29:36.112948385 +0000 UTC
+    End time       : 2026-12-09 01:29:36.113020962 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> asgi.event.type: Str(http.response.start)
+     -> http.response.status_code: Int(200)
+Span #1
+    Trace ID       : 7aae19bd3710058ad36c417edb33a943
+    Parent ID      : e80fd8a418fd3c61
+    ID             : 8597b7667f22fc3a
+    Name           : GET /work http send
+    Kind           : Internal
+    Start time     : 2026-12-09 01:29:36.113385028 +0000 UTC
+    End time       : 2026-12-09 01:29:36.113410155 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> asgi.event.type: Str(http.response.body)
+Span #2
+    Trace ID       : 7aae19bd3710058ad36c417edb33a943
+    Parent ID      : 
+    ID             : e80fd8a418fd3c61
+    Name           : GET /work
+    Kind           : Server
+    Start time     : 2026-12-09 01:29:36.110910675 +0000 UTC
+    End time       : 2026-12-09 01:29:36.113503731 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> url.scheme: Str(http)
+     -> server.address: Str(10.244.1.80:8000)
+     -> server.port: Int(8000)
+     -> network.protocol.version: Str(1.1)
+     -> url.path: Str(/work)
+     -> url.query: Str(rounds=1000)
+     -> http.request.method: Str(GET)
+     -> user_agent.original: Str(curl/8.14.1)
+     -> client.address: Str(10.244.1.7)
+     -> client.port: Int(35826)
+     -> http.route: Str(/work)
+     -> http.response.status_code: Int(200)
+	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "traces"}
+2026-12-09T01:30:20.872Z	info	Metrics	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "metrics", "resource metrics": 1, "metrics": 3, "data points": 3}
+2026-12-09T01:30:20.872Z	info	ResourceMetrics #0
+Resource SchemaURL: 
+Resource attributes:
+     -> telemetry.sdk.language: Str(python)
+     -> telemetry.sdk.name: Str(opentelemetry)
+     -> telemetry.sdk.version: Str(1.46.1)
+     -> service.instance.id: Str(eeb0c6b1-f733-4146-a896-7ef53cdd1cf6)
+     -> deployment.environment.name: Str(lab)
+     -> service.name: Str(fastapi-demo)
+     -> telemetry.auto.version: Str(0.67b1)
+ScopeMetrics #0
+ScopeMetrics SchemaURL: https://opentelemetry.io/schemas/1.21.0
+InstrumentationScope opentelemetry.instrumentation.fastapi 0.67b1
+Metric #0
+Descriptor:
+     -> Name: http.server.active_requests
+     -> Description: Number of active HTTP server requests.
+     -> Unit: {request}
+     -> DataType: Sum
+     -> IsMonotonic: false
+     -> AggregationTemporality: Cumulative
+NumberDataPoints #0
+Data point attributes:
+     -> url.scheme: Str(http)
+     -> http.request.method: Str(GET)
+StartTimestamp: 2026-12-09 01:29:36.111184852 +0000 UTC
+Timestamp: 2026-12-09 01:30:20.644633552 +0000 UTC
+Value: 0
+Metric #1
+Descriptor:
+     -> Name: http.server.request.duration
+     -> Description: Duration of HTTP server requests.
+     -> Unit: s
+     -> DataType: Histogram
+     -> AggregationTemporality: Cumulative
+HistogramDataPoints #0
+Data point attributes:
+     -> url.scheme: Str(http)
+     -> network.protocol.version: Str(1.1)
+     -> http.request.method: Str(GET)
+     -> http.route: Str(/work)
+     -> http.response.status_code: Int(200)
+StartTimestamp: 2026-12-09 01:29:36.113815869 +0000 UTC
+Timestamp: 2026-12-09 01:30:20.644633552 +0000 UTC
+Count: 1
+Sum: 0.003247
+Min: 0.003247
+Max: 0.003247
+ExplicitBounds #0: 0.005000
+ExplicitBounds #1: 0.010000
+ExplicitBounds #2: 0.025000
+ExplicitBounds #3: 0.050000
+ExplicitBounds #4: 0.075000
+ExplicitBounds #5: 0.100000
+ExplicitBounds #6: 0.250000
+ExplicitBounds #7: 0.500000
+ExplicitBounds #8: 0.750000
+ExplicitBounds #9: 1.000000
+ExplicitBounds #10: 2.500000
+ExplicitBounds #11: 5.000000
+ExplicitBounds #12: 7.500000
+ExplicitBounds #13: 10.000000
+Buckets #0, Count: 1
+Buckets #1, Count: 0
+Buckets #2, Count: 0
+Buckets #3, Count: 0
+Buckets #4, Count: 0
+Buckets #5, Count: 0
+Buckets #6, Count: 0
+Buckets #7, Count: 0
+Buckets #8, Count: 0
+Buckets #9, Count: 0
+Buckets #10, Count: 0
+Buckets #11, Count: 0
+Buckets #12, Count: 0
+Buckets #13, Count: 0
+Buckets #14, Count: 0
+Exemplars:
+Exemplar #0
+     -> Trace ID: 7aae19bd3710058ad36c417edb33a943
+     -> Span ID: e80fd8a418fd3c61
+     -> Timestamp: 2026-12-09 01:29:36.113609761 +0000 UTC
+     -> Value: 0.003247
+Metric #2
+Descriptor:
+     -> Name: http.server.response.body.size
+     -> Description: Size of HTTP server response bodies.
+     -> Unit: By
+     -> DataType: Histogram
+     -> AggregationTemporality: Cumulative
+HistogramDataPoints #0
+Data point attributes:
+     -> url.scheme: Str(http)
+     -> network.protocol.version: Str(1.1)
+     -> http.request.method: Str(GET)
+     -> http.route: Str(/work)
+     -> http.response.status_code: Int(200)
+StartTimestamp: 2026-12-09 01:29:36.11398052 +0000 UTC
+Timestamp: 2026-12-09 01:30:20.644633552 +0000 UTC
+Count: 1
+Sum: 43.000000
+Min: 43.000000
+Max: 43.000000
+ExplicitBounds #0: 0.000000
+ExplicitBounds #1: 5.000000
+ExplicitBounds #2: 10.000000
+ExplicitBounds #3: 25.000000
+ExplicitBounds #4: 50.000000
+ExplicitBounds #5: 75.000000
+ExplicitBounds #6: 100.000000
+ExplicitBounds #7: 250.000000
+ExplicitBounds #8: 500.000000
+ExplicitBounds #9: 750.000000
+ExplicitBounds #10: 1000.000000
+ExplicitBounds #11: 2500.000000
+ExplicitBounds #12: 5000.000000
+ExplicitBounds #13: 7500.000000
+ExplicitBounds #14: 10000.000000
+Buckets #0, Count: 0
+Buckets #1, Count: 0
+Buckets #2, Count: 0
+Buckets #3, Count: 0
+Buckets #4, Count: 1
+Buckets #5, Count: 0
+Buckets #6, Count: 0
+Buckets #7, Count: 0
+Buckets #8, Count: 0
+Buckets #9, Count: 0
+Buckets #10, Count: 0
+Buckets #11, Count: 0
+Buckets #12, Count: 0
+Buckets #13, Count: 0
+Buckets #14, Count: 0
+Buckets #15, Count: 0
+Exemplars:
+Exemplar #0
+     -> Trace ID: 7aae19bd3710058ad36c417edb33a943
+     -> Span ID: e80fd8a418fd3c61
+     -> Timestamp: 2026-12-09 01:29:36.113912742 +0000 UTC
+     -> Value: 43
+	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "metrics"}

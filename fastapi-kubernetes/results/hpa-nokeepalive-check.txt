@@ -1,0 +1,13 @@
+== --disable-keepalive load, t=75s
+fastapi-demo   Deployment/fastapi-demo   cpu: 249%/70%   2     10    10    23m
+NAME                            CPU(cores)   MEMORY(bytes)   
+fastapi-demo-7ff7b5844d-htls2   713m         43Mi            
+fastapi-demo-7ff7b5844d-gcstm   707m         43Mi            
+fastapi-demo-7ff7b5844d-bgj8r   673m         42Mi            
+fastapi-demo-7ff7b5844d-gkn9b   615m         42Mi            
+fastapi-demo-7ff7b5844d-2sshj   609m         42Mi            
+fastapi-demo-7ff7b5844d-pvgjx   608m         42Mi            
+fastapi-demo-7ff7b5844d-wrxcs   597m         42Mi            
+fastapi-demo-7ff7b5844d-j9f2g   582m         42Mi            
+fastapi-demo-7ff7b5844d-hpp9c   578m         42Mi            
+fastapi-demo-7ff7b5844d-pknnx   548m         42Mi            

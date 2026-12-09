@@ -1,0 +1,73 @@
+#0 building with "uvlab" instance using docker-container driver
+
+#1 [internal] load build definition from Dockerfile.uv-single
+#1 transferring dockerfile: 814B done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.5s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.13
+#4 DONE 0.4s
+
+#5 [internal] load metadata for docker.io/library/python:3.13-slim
+#5 DONE 0.4s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 85B done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 DONE 0.0s
+
+#8 [stage-0 1/6] FROM docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#8 resolve docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 0.0s done
+#8 DONE 0.1s
+
+#9 FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af
+#9 resolve ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af 0.1s done
+#9 DONE 0.1s
+
+#7 [internal] load build context
+#7 transferring context: 1.22kB done
+#7 DONE 0.0s
+
+#10 [stage-0 2/6] COPY --from=ghcr.io/astral-sh/uv:0.13.13 /uv /uvx /bin/
+#10 CACHED
+
+#11 [stage-0 3/6] WORKDIR /app
+#11 CACHED
+
+#12 [stage-0 4/6] RUN --mount=type=cache,target=/root/.cache/uv     --mount=type=bind,source=uv.lock,target=uv.lock     --mount=type=bind,source=pyproject.toml,target=pyproject.toml     uv sync --locked --no-install-project
+#12 CACHED
+
+#13 [stage-0 5/6] COPY . /app
+#13 DONE 0.1s
+
+#14 [stage-0 6/6] RUN --mount=type=cache,target=/root/.cache/uv     uv sync --locked
+#14 0.199 Resolved 30 packages in 3ms
+#14 0.204    Building hello-api @ file:///app
+#14 0.206       Built hello-api @ file:///app
+#14 0.214 Prepared 1 package in 11ms
+#14 0.223 Installed 1 package in 8ms
+#14 0.532 Bytecode compiled 464 files in 306ms
+#14 0.532  + hello-api==0.1.0 (from file:///app)
+#14 DONE 0.7s
+
+#15 exporting to docker image format
+#15 exporting layers
+#15 exporting layers 0.2s done
+#15 exporting manifest sha256:ec3d30ecd383b064e71a74e6a1ad87bc76e423bca481d19ea370c7c80d2f4fd8 0.0s done
+#15 exporting config sha256:2049df4366dbdebf2645bb45070dbdbcac0caf72baf27b9b80431028dfa53d1f 0.0s done
+#15 sending tarball
+#15 sending tarball 0.9s done
+#15 DONE 1.1s
+
+#16 importing to docker
+#16 loading layer 8b2c8f040d9f 32.77kB / 57.15kB 0.1s done
+#16 loading layer 28824517600d 4.57kB / 4.57kB 0.1s done
+#16 DONE 0.1s

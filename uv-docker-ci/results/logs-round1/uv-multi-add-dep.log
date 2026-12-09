@@ -1,0 +1,106 @@
+#0 building with "uvlab" instance using docker-container driver
+
+#1 [internal] load build definition from Dockerfile.uv-multi
+#1 transferring dockerfile: 1.02kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 2.5s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.13
+#4 DONE 0.4s
+
+#5 [internal] load metadata for docker.io/library/python:3.13-slim
+#5 DONE 1.4s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 85B done
+#6 DONE 0.0s
+
+#7 FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af
+#7 resolve ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af 0.0s done
+#7 DONE 0.0s
+
+#8 [builder 1/6] FROM docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#8 resolve docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 0.0s done
+#8 DONE 0.1s
+
+#9 [internal] load build context
+#9 transferring context: 182.55kB 0.0s done
+#9 DONE 0.0s
+
+#10 [builder 2/6] COPY --from=ghcr.io/astral-sh/uv:0.13.13 /uv /uvx /bin/
+#10 CACHED
+
+#11 [builder 3/6] WORKDIR /app
+#11 CACHED
+
+#12 [builder 4/6] RUN --mount=type=cache,target=/root/.cache/uv     --mount=type=bind,source=uv.lock,target=uv.lock     --mount=type=bind,source=pyproject.toml,target=pyproject.toml     uv sync --locked --no-install-project --no-editable
+#12 0.122 Using CPython 3.13.18 interpreter at: /usr/local/bin/python3
+#12 0.122 Creating virtual environment at: .venv
+#12 0.127 Resolved 31 packages in 1ms
+#12 1.132 Prepared 1 package in 1.00s
+#12 1.285 Installed 21 packages in 152ms
+#12 2.289 Bytecode compiled 465 files in 1.00s
+#12 2.289  + annotated-doc==0.0.7
+#12 2.289  + annotated-types==0.8.0
+#12 2.290  + anyio==4.16.0
+#12 2.290  + click==8.5.1
+#12 2.290  + fastapi==0.166.0
+#12 2.290  + h11==0.16.0
+#12 2.290  + httptools==0.9.0
+#12 2.290  + idna==3.21
+#12 2.290  + opentelemetry-api==1.46.1
+#12 2.290  + orjson==3.13.0
+#12 2.290  + pydantic==2.14.4
+#12 2.291  + pydantic-core==2.50.5
+#12 2.291  + python-dotenv==1.2.4
+#12 2.291  + pyyaml==6.0.4
+#12 2.291  + starlette==1.10.0
+#12 2.292  + typing-extensions==4.16.0
+#12 2.292  + typing-inspection==0.4.5
+#12 2.292  + uvicorn==0.56.0
+#12 2.293  + uvloop==0.24.0
+#12 2.293  + watchfiles==1.3.0
+#12 2.293  + websockets==17.4
+#12 DONE 3.1s
+
+#13 [builder 5/6] COPY . /app
+#13 DONE 0.1s
+
+#14 [builder 6/6] RUN --mount=type=cache,target=/root/.cache/uv     uv sync --locked --no-editable
+#14 0.428 Resolved 31 packages in 2ms
+#14 0.432    Building hello-api @ file:///app
+#14 0.434       Built hello-api @ file:///app
+#14 0.440 Prepared 1 package in 8ms
+#14 0.447 Installed 1 package in 6ms
+#14 0.641 Bytecode compiled 466 files in 194ms
+#14 0.641  + hello-api==0.1.0 (from file:///app)
+#14 DONE 0.7s
+
+#15 [stage-1 2/4] RUN groupadd --system --gid 10001 app  && useradd --system --uid 10001 --gid app --no-create-home app
+#15 CACHED
+
+#16 [stage-1 3/4] COPY --from=builder --chown=app:app /app/.venv /app/.venv
+#16 DONE 0.6s
+
+#17 [stage-1 4/4] WORKDIR /app
+#17 DONE 0.1s
+
+#18 exporting to docker image format
+#18 exporting layers
+#18 exporting layers 3.1s done
+#18 exporting manifest sha256:3cd08d2f0675a0673beffad9e107ff571a2a199c142d0b8f588084f02a760d9e 0.0s done
+#18 exporting config sha256:b30a5cc65f3588e9518295812f3d40ba6cfe9ba39a5e499f71ebf89d28fe5675 0.0s done
+#18 sending tarball
+#18 sending tarball 1.5s done
+#18 DONE 4.7s
+
+#19 importing to docker
+#19 loading layer cdfa5403e4ff 131.07kB / 12.86MB 0.9s done
+#19 loading layer 5f70bf18a086 32B / 32B 0.1s done
+#19 DONE 0.9s

@@ -1,0 +1,67 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fastapi-demo
+  labels: {app: fastapi-demo}
+spec:
+  replicas: 3
+  revisionHistoryLimit: 3
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}
+  selector:
+    matchLabels: {app: fastapi-demo}
+  template:
+    metadata:
+      labels: {app: fastapi-demo}
+    spec:
+      terminationGracePeriodSeconds: 30
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+      - name: app
+        image: fastapi-demo:0.1.0
+        imagePullPolicy: IfNotPresent
+        args: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000",
+               "--workers", "1", "--timeout-graceful-shutdown", "15"]
+        ports:
+        - {name: http, containerPort: 8000}
+        env:
+        - {name: STARTUP_SECONDS, value: "10"}
+        resources:
+          requests: {cpu: 250m, memory: 128Mi}
+          limits: {memory: 256Mi}
+        startupProbe:
+          httpGet: {path: /healthz, port: http}
+          periodSeconds: 2
+          failureThreshold: 30
+        livenessProbe:
+          httpGet: {path: /healthz, port: http}
+          periodSeconds: 10
+          timeoutSeconds: 2
+          failureThreshold: 3
+        readinessProbe:
+          httpGet: {path: /readyz, port: http}
+          periodSeconds: 5
+          timeoutSeconds: 2
+          failureThreshold: 1
+        lifecycle:
+          preStop:
+            sleep: {seconds: 10}
+        securityContext:
+          allowPrivilegeEscalation: false
+          readOnlyRootFilesystem: true
+          capabilities: {drop: ["ALL"]}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: fastapi-demo
+spec:
+  selector: {app: fastapi-demo}
+  ports:
+  - {name: http, port: 80, targetPort: http}

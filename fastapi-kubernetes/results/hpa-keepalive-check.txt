@@ -1,0 +1,13 @@
+== keep-alive load (16 conns opened while 2 pods existed), t=115s
+fastapi-demo   Deployment/fastapi-demo   cpu: 82%/70%   2     10    10    21m
+NAME                            CPU(cores)   MEMORY(bytes)   
+fastapi-demo-7ff7b5844d-gcstm   1024m        42Mi            
+fastapi-demo-7ff7b5844d-gkn9b   1019m        42Mi            
+fastapi-demo-7ff7b5844d-2sshj   2m           41Mi            
+fastapi-demo-7ff7b5844d-bgj8r   2m           41Mi            
+fastapi-demo-7ff7b5844d-hpp9c   2m           41Mi            
+fastapi-demo-7ff7b5844d-htls2   2m           41Mi            
+fastapi-demo-7ff7b5844d-j9f2g   2m           41Mi            
+fastapi-demo-7ff7b5844d-pknnx   2m           41Mi            
+fastapi-demo-7ff7b5844d-pvgjx   2m           41Mi            
+fastapi-demo-7ff7b5844d-wrxcs   2m           41Mi            

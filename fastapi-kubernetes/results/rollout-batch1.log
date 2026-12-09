@@ -1,0 +1,45 @@
+### no-prestop run2 keepalive
+rollout took 45s
+  Success rate:	99.97%
+  Total:	90001.7034 ms
+  Requests/sec:	200.0295
+Status code distribution:
+  [200] 17995 responses
+
+Error distribution:
+  [4] Connection refused (os error 111)
+  [3] aborted due to deadline
+  [1] connection error
+### no-prestop no-keepalive
+rollout took 44s
+  Success rate:	98.90%
+  Total:	90001.6087 ms
+  Requests/sec:	189.9633
+Status code distribution:
+  [200] 16899 responses
+
+Error distribution:
+  [104] timeout
+  [84] Connection refused (os error 111)
+  [10] aborted due to deadline
+### prestop run2 keepalive
+rollout took 44s
+  Success rate:	99.98%
+  Total:	90000.7232 ms
+  Requests/sec:	200.0206
+Status code distribution:
+  [200] 17996 responses
+
+Error distribution:
+  [4] Connection refused (os error 111)
+  [2] aborted due to deadline
+### prestop no-keepalive
+rollout took 43s
+  Success rate:	100.00%
+  Total:	90001.7412 ms
+  Requests/sec:	200.0072
+Status code distribution:
+  [200] 18000 responses
+
+Error distribution:
+  [1] aborted due to deadline

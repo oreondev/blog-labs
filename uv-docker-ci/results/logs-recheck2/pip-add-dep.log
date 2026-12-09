@@ -1,0 +1,106 @@
+#0 building with "uvlab" instance using docker-container driver
+
+#1 [internal] load build definition from Dockerfile.pip
+#1 transferring dockerfile: 290B done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.3s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/python:3.13-slim
+#4 DONE 0.3s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 85B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 36.75kB done
+#6 DONE 0.0s
+
+#7 [1/5] FROM docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#7 resolve docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 done
+#7 DONE 0.0s
+
+#8 [2/5] WORKDIR /app
+#8 CACHED
+
+#9 [3/5] COPY requirements.txt .
+#9 DONE 0.0s
+
+#10 [4/5] RUN pip install -r requirements.txt
+#10 2.798 Collecting annotated-doc==0.0.7 (from -r requirements.txt (line 3))
+#10 3.542   Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#10 3.597 Collecting annotated-types==0.8.0 (from -r requirements.txt (line 7))
+#10 3.792   Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#10 3.876 Collecting anyio==4.16.0 (from -r requirements.txt (line 11))
+#10 4.070   Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 4.506 Collecting click==8.5.1 (from -r requirements.txt (line 18))
+#10 4.700   Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 5.026 Collecting fastapi==0.166.0 (from -r requirements.txt (line 22))
+#10 5.309   Downloading fastapi-0.166.0-py3-none-any.whl (161 kB)
+#10 5.842 Collecting h11==0.16.0 (from -r requirements.txt (line 26))
+#10 6.049   Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 6.523 Collecting httptools==0.9.0 (from -r requirements.txt (line 30))
+#10 6.728   Downloading httptools-0.9.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (520 kB)
+#10 9.774 Collecting idna==3.21 (from -r requirements.txt (line 98))
+#10 9.969   Downloading idna-3.21-py3-none-any.whl (69 kB)
+#10 10.90 Collecting opentelemetry-api==1.46.1 (from -r requirements.txt (line 102))
+#10 11.10   Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#10 12.36 Collecting orjson==3.13.0 (from -r requirements.txt (line 106))
+#10 12.59   Downloading orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (130 kB)
+#10 14.23 Collecting pydantic==2.14.4 (from -r requirements.txt (line 139))
+#10 14.42   Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#10 29.54 Collecting pydantic-core==2.50.5 (from -r requirements.txt (line 145))
+#10 29.74   Downloading pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#10 66.88      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 68.6 kB/s  0:00:37
+#10 66.92 Collecting python-dotenv==1.2.4 (from -r requirements.txt (line 227))
+#10 67.10   Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#10 68.05 Collecting pyyaml==6.0.4 (from -r requirements.txt (line 231))
+#10 68.25   Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (838 kB)
+#10 87.09      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 838.5/838.5 kB 50.5 kB/s  0:00:18
+#10 87.16 Collecting starlette==1.10.0 (from -r requirements.txt (line 280))
+#10 87.36   Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#10 88.73 Collecting typing-extensions==4.16.0 (from -r requirements.txt (line 284))
+#10 88.90   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 90.02 Collecting typing-inspection==0.4.5 (from -r requirements.txt (line 294))
+#10 90.21   Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 92.00 Collecting uvicorn==0.56.0 (from -r requirements.txt (line 300))
+#10 92.19   Downloading uvicorn-0.56.0-py3-none-any.whl (88 kB)
+#10 95.82 Collecting uvloop==0.24.0 (from -r requirements.txt (line 304))
+#10 96.14   Downloading uvloop-0.24.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
+#10 181.1      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 62.6 kB/s  0:01:24
+#10 181.4 Collecting watchfiles==1.3.0 (from -r requirements.txt (line 337))
+#10 181.6   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#10 190.4 Collecting websockets==17.4 (from -r requirements.txt (line 368))
+#10 190.6   Downloading websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#10 195.9 Installing collected packages: websockets, uvloop, typing-extensions, pyyaml, python-dotenv, orjson, idna, httptools, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, opentelemetry-api, anyio, watchfiles, starlette, pydantic, fastapi
+#10 197.3 
+#10 197.3 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.166.0 h11-0.16.0 httptools-0.9.0 idna-3.21 opentelemetry-api-1.46.1 orjson-3.13.0 pydantic-2.14.4 pydantic-core-2.50.5 python-dotenv-1.2.4 pyyaml-6.0.4 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.56.0 uvloop-0.24.0 watchfiles-1.3.0 websockets-17.4
+#10 197.3 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 197.3 
+#10 197.3 [notice] A new release of pip is available: 26.2.2 -> 26.3
+#10 197.3 [notice] To update, run: pip install --upgrade pip
+#10 DONE 197.6s
+
+#11 [5/5] COPY src ./src
+#11 DONE 0.0s
+
+#12 exporting to docker image format
+#12 exporting layers
+#12 exporting layers 2.5s done
+#12 exporting manifest sha256:ba01775c5939285abbd1a8dc1cb41965f3a928e0edf0017890973ec8c2d54294 done
+#12 exporting config sha256:af0ada0a1cdcdbae6bcc5d493e88f553097733ba5c7cb6e5cecf4507179a73b1 done
+#12 sending tarball
+#12 sending tarball 1.3s done
+#12 DONE 3.8s
+
+#13 importing to docker
+#13 loading layer e281638564be 15.57kB / 15.57kB 0.8s done
+#13 loading layer 76de1037ec40 327.68kB / 29.94MB 0.7s done
+#13 loading layer 52312934828c 2.12kB / 2.12kB 0.0s done
+#13 DONE 0.8s

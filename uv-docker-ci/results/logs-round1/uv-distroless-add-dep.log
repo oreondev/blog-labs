@@ -1,0 +1,116 @@
+#0 building with "uvlab" instance using docker-container driver
+
+#1 [internal] load build definition from Dockerfile.uv-distroless
+#1 transferring dockerfile: 1.24kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.4s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.13
+#4 DONE 0.4s
+
+#5 [internal] load metadata for docker.io/library/python:3.13-slim
+#5 DONE 0.5s
+
+#6 [internal] load metadata for gcr.io/distroless/cc-debian13:nonroot
+#6 DONE 0.5s
+
+#7 [internal] load .dockerignore
+#7 transferring context: 85B done
+#7 DONE 0.0s
+
+#8 [stage-1 1/4] FROM gcr.io/distroless/cc-debian13:nonroot@sha256:46bae1955087b0be4992274c775bbc94896c664fad4a45c0ab0cbbb6d4cf47ea
+#8 resolve gcr.io/distroless/cc-debian13:nonroot@sha256:46bae1955087b0be4992274c775bbc94896c664fad4a45c0ab0cbbb6d4cf47ea 0.1s done
+#8 DONE 0.1s
+
+#9 FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af
+#9 resolve ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af 0.1s done
+#9 DONE 0.1s
+
+#10 [builder 1/7] FROM docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#10 resolve docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 0.1s done
+#10 DONE 0.1s
+
+#11 [internal] load build context
+#11 transferring context: 182.55kB done
+#11 DONE 0.0s
+
+#12 [builder 2/7] COPY --from=ghcr.io/astral-sh/uv:0.13.13 /uv /uvx /bin/
+#12 CACHED
+
+#13 [builder 3/7] RUN --mount=type=cache,target=/root/.cache/uv     uv python install 3.13
+#13 CACHED
+
+#14 [builder 4/7] WORKDIR /app
+#14 CACHED
+
+#15 [builder 5/7] RUN --mount=type=cache,target=/root/.cache/uv     --mount=type=bind,source=uv.lock,target=uv.lock     --mount=type=bind,source=pyproject.toml,target=pyproject.toml     --mount=type=bind,source=.python-version,target=.python-version     uv sync --locked --no-install-project --no-editable
+#15 0.131 Using CPython 3.13.18
+#15 0.131 Creating virtual environment at: .venv
+#15 0.137 Resolved 31 packages in 1ms
+#15 0.571 Prepared 1 package in 430ms
+#15 0.662 Installed 21 packages in 91ms
+#15 1.187 Bytecode compiled 465 files in 523ms
+#15 1.187  + annotated-doc==0.0.7
+#15 1.187  + annotated-types==0.8.0
+#15 1.187  + anyio==4.16.0
+#15 1.187  + click==8.5.1
+#15 1.187  + fastapi==0.166.0
+#15 1.187  + h11==0.16.0
+#15 1.187  + httptools==0.9.0
+#15 1.187  + idna==3.21
+#15 1.187  + opentelemetry-api==1.46.1
+#15 1.187  + orjson==3.13.0
+#15 1.187  + pydantic==2.14.4
+#15 1.187  + pydantic-core==2.50.5
+#15 1.187  + python-dotenv==1.2.4
+#15 1.187  + pyyaml==6.0.4
+#15 1.187  + starlette==1.10.0
+#15 1.187  + typing-extensions==4.16.0
+#15 1.187  + typing-inspection==0.4.5
+#15 1.187  + uvicorn==0.56.0
+#15 1.187  + uvloop==0.24.0
+#15 1.187  + watchfiles==1.3.0
+#15 1.188  + websockets==17.4
+#15 DONE 1.3s
+
+#16 [builder 6/7] COPY . /app
+#16 DONE 0.1s
+
+#17 [builder 7/7] RUN --mount=type=cache,target=/root/.cache/uv     uv sync --locked --no-editable
+#17 0.233 Resolved 31 packages in 1ms
+#17 0.238    Building hello-api @ file:///app
+#17 0.241       Built hello-api @ file:///app
+#17 0.247 Prepared 1 package in 10ms
+#17 0.252 Installed 1 package in 5ms
+#17 0.443 Bytecode compiled 466 files in 190ms
+#17 0.443  + hello-api==0.1.0 (from file:///app)
+#17 DONE 0.5s
+
+#18 [stage-1 2/4] COPY --from=builder /python /python
+#18 CACHED
+
+#19 [stage-1 3/4] COPY --from=builder --chown=nonroot:nonroot /app/.venv /app/.venv
+#19 DONE 0.5s
+
+#20 [stage-1 4/4] WORKDIR /app
+#20 DONE 0.1s
+
+#21 exporting to docker image format
+#21 exporting layers
+#21 exporting layers 2.8s done
+#21 exporting manifest sha256:3b61e9d92ccf51f743522c59ab0ce5d83f698938a90644b1c2fca7a86bb5eff7 0.0s done
+#21 exporting config sha256:d7024ac7e04ced47d68a313333d5b3a6ab31db1d6e1bbf6fb9a1383a3d50602b 0.0s done
+#21 sending tarball
+#21 sending tarball 1.6s done
+#21 DONE 4.5s
+
+#22 importing to docker
+#22 loading layer 9b6fb08bf540 131.07kB / 12.86MB 0.8s done
+#22 loading layer 5f70bf18a086 32B / 32B 0.1s done
+#22 DONE 0.8s

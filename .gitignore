@@ -1,0 +1,5 @@
+kubeconfig
+bin/
+.venv/
+__pycache__/
+*.class

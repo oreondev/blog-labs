@@ -1,0 +1,24 @@
+docker.io/library/eclipse-temurin:25-jdk
+docker.io/library/eclipse-temurin:21-jdk
+docker.io/library/eclipse-temurin:17-jdk
+== 25-jdk
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)
+sha256:96adcb57635445c4804ce9a595296f0dc34dd64ac6af330165b179f86df5ac81 415509158
+== 21-jdk
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+sha256:02df620833e49bbf92da35e1397c87ab9cc045fa0e6e5665fcc72e9a0ff4c873 476765989
+== 17-jdk
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+sha256:162f67124a23631df7905012b43f98776698577bd2c9000f6aa2c4bd142e3ec1 449790866
+
+[exited with code 0]
+Docker 27.3.1 cgroup v2 driver systemd kernel 7.0.0-43-generic NCPU 16 Mem 40791932928
+eclipse-temurin:17-jdk eclipse-temurin@sha256:963b4ab583002a9698a4fd7df7cb6a2f99fb45514602d17352f9e70726446bcf
+eclipse-temurin:21-jdk eclipse-temurin@sha256:8f082b23454849eb4f5426c3306e0356765f7c3aaef35fd0b1dea21523802b65
+eclipse-temurin:25-jdk eclipse-temurin@sha256:ec6878be752d11efdc4618176477c8056a7fd6945c63bd2d0a9b2d052323bbee

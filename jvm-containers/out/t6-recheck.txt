@@ -1,0 +1,152 @@
+Unable to find image 'eclipse-temurin:25-jdk' locally
+25-jdk: Pulling from library/eclipse-temurin
+07873f573b71: Pulling fs layer
+061e132f6062: Pulling fs layer
+fd084133ce32: Pulling fs layer
+d627c6cd40c8: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+3437706dd8a5: Pulling fs layer
+d627c6cd40c8: Waiting
+4f4fb700ef54: Waiting
+3437706dd8a5: Waiting
+061e132f6062: Verifying Checksum
+061e132f6062: Download complete
+fd084133ce32: Download complete
+4f4fb700ef54: Verifying Checksum
+4f4fb700ef54: Download complete
+3437706dd8a5: Download complete
+07873f573b71: Verifying Checksum
+07873f573b71: Download complete
+07873f573b71: Pull complete
+061e132f6062: Pull complete
+fd084133ce32: Pull complete
+d627c6cd40c8: Verifying Checksum
+d627c6cd40c8: Download complete
+d627c6cd40c8: Pull complete
+4f4fb700ef54: Pull complete
+3437706dd8a5: Pull complete
+Digest: sha256:52caa0722fa695e3a66e032aaae9d3aac46662fdb8b63dfa81456050226eed75
+Status: Downloaded newer image for eclipse-temurin:25-jdk
+=== JDK 17 --cpus=2 CfTest
+Unable to find image 'eclipse-temurin:17-jdk' locally
+17-jdk: Pulling from library/eclipse-temurin
+07873f573b71: Already exists
+061e132f6062: Already exists
+2baed57a80c1: Pulling fs layer
+c69d669c69d6: Pulling fs layer
+47311a118bb6: Pulling fs layer
+3cf4303327d7: Pulling fs layer
+3cf4303327d7: Waiting
+47311a118bb6: Verifying Checksum
+47311a118bb6: Download complete
+2baed57a80c1: Verifying Checksum
+2baed57a80c1: Download complete
+2baed57a80c1: Pull complete
+c69d669c69d6: Verifying Checksum
+c69d669c69d6: Download complete
+c69d669c69d6: Pull complete
+47311a118bb6: Pull complete
+3cf4303327d7: Download complete
+3cf4303327d7: Pull complete
+Digest: sha256:856cb055a80d60ce4277600291550129b1d000c7c86a2dcbea28d1e89a36a105
+Status: Downloaded newer image for eclipse-temurin:17-jdk
+java.version=17.0.21.1 availableProcessors=2 commonPool.parallelism=1
+supplyAsync thread=Thread-0
+4 blocking 1s tasks took ms=1003
+=== JDK 21 --cpus=2 CfTest
+Unable to find image 'eclipse-temurin:21-jdk' locally
+21-jdk: Pulling from library/eclipse-temurin
+07873f573b71: Already exists
+061e132f6062: Already exists
+9a5b281a5d17: Pulling fs layer
+0e20baa97572: Pulling fs layer
+ef04798806ab: Pulling fs layer
+78e594794b53: Pulling fs layer
+78e594794b53: Waiting
+ef04798806ab: Download complete
+78e594794b53: Verifying Checksum
+78e594794b53: Download complete
+9a5b281a5d17: Verifying Checksum
+9a5b281a5d17: Download complete
+9a5b281a5d17: Pull complete
+0e20baa97572: Verifying Checksum
+0e20baa97572: Download complete
+0e20baa97572: Pull complete
+ef04798806ab: Pull complete
+78e594794b53: Pull complete
+Digest: sha256:e96f80a2a47215f3bab2927bbdae032cbd0bee7a402a5efd0a6b55e8dc55771a
+Status: Downloaded newer image for eclipse-temurin:21-jdk
+java.version=21.0.13.1 availableProcessors=2 commonPool.parallelism=1
+supplyAsync thread=Thread-0
+4 blocking 1s tasks took ms=1004
+=== JDK 25 --cpus=2 CfTest
+java.version=25.0.5.1 availableProcessors=2 commonPool.parallelism=1
+supplyAsync thread=ForkJoinPool.commonPool-worker-1
+4 blocking 1s tasks took ms=4009
+=== JDK 17 DirectHog + ExitOnOutOfMemoryError
+	at java.base/java.nio.Bits.reserveMemory(Bits.java:178)
+	at java.base/java.nio.DirectByteBuffer.<init>(DirectByteBuffer.java:121)
+	at java.base/java.nio.ByteBuffer.allocateDirect(ByteBuffer.java:332)
+	at DirectHog.main(DirectHog.java:12)
+ExitCode=1 OOMKilled=false
+=== JDK 21 DirectHog + ExitOnOutOfMemoryError
+	at java.base/java.nio.Bits.reserveMemory(Bits.java:178)
+	at java.base/java.nio.DirectByteBuffer.<init>(DirectByteBuffer.java:111)
+	at java.base/java.nio.ByteBuffer.allocateDirect(ByteBuffer.java:360)
+	at DirectHog.main(DirectHog.java:12)
+ExitCode=1 OOMKilled=false
+=== JDK 25 DirectHog + ExitOnOutOfMemoryError
+	at java.base/java.nio.Bits.reserveMemory(Bits.java:178)
+	at java.base/java.nio.DirectByteBuffer.<init>(DirectByteBuffer.java:108)
+	at java.base/java.nio.ByteBuffer.allocateDirect(ByteBuffer.java:367)
+	at DirectHog.main(DirectHog.java:12)
+ExitCode=1 OOMKilled=false
+=== swap line without --memory-swap
+Operating System Metrics:
+    Provider: cgroupv2
+    Effective CPU Count: 2
+    CPU Period: 100000us
+    CPU Quota: 150000us
+    CPU Shares: -1
+    List of Processors: N/A
+    List of Effective Processors, 16 total: 
+    0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 
+    List of Memory Nodes: N/A
+    List of Available Memory Nodes, 1 total: 
+    0 
+=== with --memory-swap=512m
+Operating System Metrics:
+    Provider: cgroupv2
+    Effective CPU Count: 2
+    CPU Period: 100000us
+    CPU Quota: 150000us
+    CPU Shares: -1
+    List of Processors: N/A
+    List of Effective Processors, 16 total: 
+    0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 
+    List of Memory Nodes: N/A
+    List of Available Memory Nodes, 1 total: 
+    0 
+=== digests
+eclipse-temurin:25-jdk sha256:52caa0722fa695e3a66e032aaae9d3aac46662fdb8b63dfa81456050226eed75
+eclipse-temurin:21-jdk sha256:e96f80a2a47215f3bab2927bbdae032cbd0bee7a402a5efd0a6b55e8dc55771a
+eclipse-temurin:17-jdk sha256:856cb055a80d60ce4277600291550129b1d000c7c86a2dcbea28d1e89a36a105
+=== fastapi samebase
+sha256:e8c9bfd347b3e12ab5fedc1fc538019ec139f3e9c63a33d59a8f04cb53919cec
+218484018
+1d0443d9b917af65c10fefa2e772d4fe9e64a6997f78da0c9cd6980ba19d2101
+{"ready":true} 200
+{"rounds":1000,"digest":"6bbcaffe615c09f4"}
+uid=10001 gid=10001 groups=10001
+Python 3.14.11
+/usr/local/bin/python3.14
+drwxr-xr-x 4 root root 4096 Dec  9 03:08 /app/.venv
+fsb
+ExitCode=0
+INFO:     172.17.0.1:57014 - "GET /work?rounds=1000 HTTP/1.1" 200 OK
+INFO:     SIGTERM received, readiness now 503
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
+fsb

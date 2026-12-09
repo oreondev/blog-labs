@@ -1,0 +1,40 @@
+=== JDK 25 --cpus=1 --memory=2g java[]
+availableProcessors=1 commonPool.parallelism=1
+run 0: primes=216816 time_ms=889
+run 1: primes=216816 time_ms=903
+run 2: primes=216816 time_ms=996
+run 3: primes=216816 time_ms=823
+run 4: primes=216816 time_ms=868
+usage_usec 6824509 nr_periods 69 nr_throttled 60 throttled_usec 5032417 
+=== JDK 25 --cpus=2 --memory=2g java[]
+availableProcessors=2 commonPool.parallelism=1
+run 0: primes=216816 time_ms=546
+run 1: primes=216816 time_ms=538
+run 2: primes=216816 time_ms=566
+run 3: primes=216816 time_ms=769
+run 4: primes=216816 time_ms=712
+usage_usec 7147137 nr_periods 45 nr_throttled 10 throttled_usec 19459 
+=== JDK 25 --cpus=4 --memory=2g java[]
+availableProcessors=4 commonPool.parallelism=3
+run 0: primes=216816 time_ms=291
+run 1: primes=216816 time_ms=285
+run 2: primes=216816 time_ms=287
+run 3: primes=216816 time_ms=278
+run 4: primes=216816 time_ms=310
+usage_usec 7740531 nr_periods 24 nr_throttled 1 throttled_usec 984 
+=== JDK 25 --cpus=1 --memory=2g java[-XX:ActiveProcessorCount=8]
+availableProcessors=8 commonPool.parallelism=7
+run 0: primes=216816 time_ms=1009
+run 1: primes=216816 time_ms=1004
+run 2: primes=216816 time_ms=1018
+run 3: primes=216816 time_ms=997
+run 4: primes=216816 time_ms=999
+usage_usec 7650021 nr_periods 78 nr_throttled 76 throttled_usec 48943547 
+=== JDK 25 --cpuset-cpus=0-3 --memory=2g java[]
+availableProcessors=4 commonPool.parallelism=3
+run 0: primes=216816 time_ms=473
+run 1: primes=216816 time_ms=480
+run 2: primes=216816 time_ms=573
+run 3: primes=216816 time_ms=617
+run 4: primes=216816 time_ms=519
+usage_usec 13824519 nr_periods 0 nr_throttled 0 throttled_usec 0 

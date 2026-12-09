@@ -1,0 +1,16 @@
+uv-single	cold	15.5	rc=0	204368335
+uv-single	nochange	3.2	rc=0	204368335
+uv-single	code-change	3.7	rc=0	204368374
+uv-single	add-dep	9.5	rc=0	204718056
+pip	cold	26.8	rc=0	180878508
+pip	nochange	3.5	rc=0	180878508
+pip	code-change	4.1	rc=0	180878547
+pip	add-dep	43.7	rc=0	181911944
+uv-multi	cold	23.1	rc=0	159452250
+uv-multi	nochange	2.5	rc=0	159452250
+uv-multi	code-change	9.5	rc=0	159452289
+uv-multi	add-dep	14.3	rc=0	159789164
+uv-distroless	cold	37.2	rc=0	186626642
+uv-distroless	nochange	3.1	rc=0	186626642
+uv-distroless	code-change	8.8	rc=0	186626681
+uv-distroless	add-dep	9.9	rc=0	186963556

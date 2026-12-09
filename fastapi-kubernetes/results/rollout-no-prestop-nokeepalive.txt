@@ -1,0 +1,49 @@
+Summary:
+  Success rate:	98.90%
+  Total:	90001.6087 ms
+  Slowest:	24.0599 ms
+  Fastest:	0.4935 ms
+  Average:	1.9948 ms
+  Requests/sec:	189.9633
+
+  Total data:	1.09 MiB
+  Size/request:	67 B
+  Size/sec:	12.36 KiB
+
+Response time histogram:
+   0.493 ms [1]     |
+   2.850 ms [14617] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+   5.207 ms [1466]  |■■■
+   7.563 ms [459]   |■
+   9.920 ms [169]   |
+  12.277 ms [101]   |
+  14.633 ms [47]    |
+  16.990 ms [21]    |
+  19.347 ms [13]    |
+  21.703 ms [2]     |
+  24.060 ms [3]     |
+
+Response time distribution:
+  10.00% in 0.9499 ms
+  25.00% in 1.1452 ms
+  50.00% in 1.4821 ms
+  75.00% in 2.0865 ms
+  90.00% in 3.4062 ms
+  95.00% in 5.0987 ms
+  99.00% in 10.1817 ms
+  99.90% in 17.3778 ms
+  99.99% in 22.1543 ms
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.2148 ms, 0.0708 ms, 10.9468 ms
+  DNS-lookup:	0.0250 ms, 0.0067 ms, 1.6579 ms
+  First byte:	1.9936 ms, 0.4932 ms, 24.0590 ms
+
+Status code distribution:
+  [200] 16899 responses
+
+Error distribution:
+  [104] timeout
+  [84] Connection refused (os error 111)
+  [10] aborted due to deadline

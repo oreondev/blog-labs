@@ -1,0 +1,7 @@
+2026-12-09T01:34:03.867563044Z INFO:     SIGTERM received, readiness now 503
+2026-12-09T01:34:03.902998344Z INFO:     Shutting down
+2026-12-09T01:34:04.008629563Z INFO:     Waiting for connections to close. (CTRL+C to force quit)
+2026-12-09T01:34:20.395673669Z INFO:     10.244.1.93:48548 - "GET /work?rounds=40000000 HTTP/1.1" 200 OK
+2026-12-09T01:34:20.445151571Z INFO:     Waiting for application shutdown.
+2026-12-09T01:34:20.446511381Z INFO:     Application shutdown complete.
+2026-12-09T01:34:20.446536589Z INFO:     Finished server process [1]

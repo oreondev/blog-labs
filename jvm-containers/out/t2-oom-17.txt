@@ -1,0 +1,54 @@
+=== JDK 17 oom-a docker[--memory=512m --memory-swap=512m] java[-Xmx1g -cp /src/classes HeapHog]
+maxMemory(MiB)=989
+allocated 100 MiB
+allocated 200 MiB
+allocated 300 MiB
+allocated 400 MiB
+ExitCode=137 OOMKilled=true
+=== JDK 17 oom-b docker[--memory=512m --memory-swap=512m] java[-XX:MaxRAMPercentage=75 -cp /src/classes HeapHog]
+maxMemory(MiB)=371
+allocated 100 MiB
+allocated 200 MiB
+allocated 300 MiB
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at HeapHog.main(HeapHog.java:11)
+ExitCode=1 OOMKilled=false
+=== JDK 17 oom-c docker[--memory=512m --memory-swap=512m] java[-XX:MaxRAMPercentage=75 -XX:+ExitOnOutOfMemoryError -cp /src/classes HeapHog]
+maxMemory(MiB)=371
+allocated 100 MiB
+allocated 200 MiB
+allocated 300 MiB
+Terminating due to java.lang.OutOfMemoryError: Java heap space
+ExitCode=3 OOMKilled=false
+=== JDK 17 oom-d docker[--memory=512m --memory-swap=512m] java[-XX:MaxRAMPercentage=75 -XX:+CrashOnOutOfMemoryError -XX:ErrorFile=/dev/null -cp /src/classes HeapHog]
+# JRE version: OpenJDK Runtime Environment Temurin-17.0.21.1+2 (17.0.21.1+2) (build 17.0.21.1+2)
+# Java VM: OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (17.0.21.1+2, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, serial gc, linux-amd64)
+# Core dump will be written. Default location: //core.1
+#
+# An error report file with more information is saved as:
+# /dev/null
+ExitCode=139 OOMKilled=false
+=== JDK 17 oom-e docker[--memory=512m --memory-swap=512m] java[-XX:MaxRAMPercentage=75 -cp /src/classes DirectHog]
+direct allocated 300 MiB
+Exception in thread "main" java.lang.OutOfMemoryError: Cannot reserve 10485760 bytes of direct buffer memory (allocated: 387973120, limit: 389283840)
+	at java.base/java.nio.Bits.reserveMemory(Bits.java:178)
+	at java.base/java.nio.DirectByteBuffer.<init>(DirectByteBuffer.java:121)
+	at java.base/java.nio.ByteBuffer.allocateDirect(ByteBuffer.java:332)
+	at DirectHog.main(DirectHog.java:12)
+ExitCode=1 OOMKilled=false
+=== JDK 17 oom-f docker[--memory=512m --memory-swap=512m] java[-XX:MaxRAMPercentage=75 -XX:MaxDirectMemorySize=64m -cp /src/classes DirectHog]
+maxMemory(MiB)=371
+Exception in thread "main" java.lang.OutOfMemoryError: Cannot reserve 10485760 bytes of direct buffer memory (allocated: 62914560, limit: 67108864)
+	at java.base/java.nio.Bits.reserveMemory(Bits.java:178)
+	at java.base/java.nio.DirectByteBuffer.<init>(DirectByteBuffer.java:121)
+	at java.base/java.nio.ByteBuffer.allocateDirect(ByteBuffer.java:332)
+	at DirectHog.main(DirectHog.java:12)
+ExitCode=1 OOMKilled=false
+=== JDK 17 oom-g docker[--memory=512m --memory-swap=512m] java[-XX:MaxRAMPercentage=75 -Xss1m -cp /src/classes ThreadHog 5000]
+threads=1500
+threads=1600
+threads=1700
+threads=1800
+threads=1900
+threads=2000
+ExitCode=137 OOMKilled=true

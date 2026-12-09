@@ -1,0 +1,5 @@
+2026-12-09T01:33:39.087496906Z INFO:     SIGTERM received, readiness now 503
+2026-12-09T01:33:39.115931655Z INFO:     Shutting down
+2026-12-09T01:33:39.216406162Z INFO:     Waiting for application shutdown.
+2026-12-09T01:33:39.216632438Z INFO:     Application shutdown complete.
+2026-12-09T01:33:39.216734801Z INFO:     Finished server process [1]

@@ -1,0 +1,60 @@
+#0 building with "uvlab" instance using docker-container driver
+
+#1 [internal] load build definition from Dockerfile.uv-single
+#1 transferring dockerfile: 814B done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.9s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.13
+#4 DONE 0.4s
+
+#5 [internal] load metadata for docker.io/library/python:3.13-slim
+#5 DONE 0.4s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 85B done
+#6 DONE 0.0s
+
+#7 FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af
+#7 resolve ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af 0.0s done
+#7 DONE 0.1s
+
+#8 [stage-0 1/6] FROM docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#8 resolve docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 0.0s done
+#8 DONE 0.1s
+
+#9 [internal] load build context
+#9 transferring context: 583B done
+#9 DONE 0.0s
+
+#10 [stage-0 4/6] RUN --mount=type=cache,target=/root/.cache/uv     --mount=type=bind,source=uv.lock,target=uv.lock     --mount=type=bind,source=pyproject.toml,target=pyproject.toml     uv sync --locked --no-install-project
+#10 CACHED
+
+#11 [stage-0 2/6] COPY --from=ghcr.io/astral-sh/uv:0.13.13 /uv /uvx /bin/
+#11 CACHED
+
+#12 [stage-0 3/6] WORKDIR /app
+#12 CACHED
+
+#13 [stage-0 5/6] COPY . /app
+#13 CACHED
+
+#14 [stage-0 6/6] RUN --mount=type=cache,target=/root/.cache/uv     uv sync --locked
+#14 CACHED
+
+#15 exporting to docker image format
+#15 exporting layers done
+#15 exporting manifest sha256:6e50be284c2d01d82a2d6b690634e968c4bd6ef826e3098e55662332af3cd648 done
+#15 exporting config sha256:68ccfe8d615712e1db3c96318fe65e1859a3a43b6009393408b2158aa9f67dfb done
+#15 sending tarball
+#15 sending tarball 0.9s done
+#15 DONE 0.9s
+
+#16 importing to docker
+#16 DONE 0.0s

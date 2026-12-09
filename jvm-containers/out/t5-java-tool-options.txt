@@ -1,0 +1,8 @@
+Picked up JAVA_TOOL_OPTIONS: -XX:MaxRAMPercentage=75 -XX:+ExitOnOutOfMemoryError -XX:MaxDirectMemorySize=64m
+java.version=25.0.5.1
+availableProcessors=2
+maxMemory(MiB)=742
+totalMemory(MiB)=15
+commonPool.parallelism=1
+gc=Copy
+gc=MarkSweepCompact

@@ -1,0 +1,80 @@
+=== JDK 17 --cpus=0.5 --memory=2g -Xlog:gc*:stdout (first lines)
+[0.005s][info][gc] Using Serial
+[0.006s][info][gc,init] CPUs: 16 total, 1 available
+[0.006s][info][gc,init] Memory: 2048M
+[0.006s][info][gc,init] Heap Min Capacity: 8M
+[0.006s][info][gc,init] Heap Initial Capacity: 32M
+[0.006s][info][gc,init] Heap Max Capacity: 512M
+=== JDK 17 --cpus=2 --memory=2g -Xlog:gc*
+[0.005s][info][gc] Using G1
+[0.007s][info][gc,init] CPUs: 16 total, 2 available
+[0.007s][info][gc,init] Memory: 2048M
+[0.007s][info][gc,init] Heap Min Capacity: 8M
+[0.007s][info][gc,init] Heap Initial Capacity: 32M
+[0.007s][info][gc,init] Heap Max Capacity: 512M
+[0.007s][info][gc,init] Parallel Workers: 2
+[0.007s][info][gc,init] Concurrent Workers: 1
+=== JDK 17 --cpus=0.5 -XX:ActiveProcessorCount=4
+java.version=17.0.21.1 availableProcessors=4 maxMemory(MiB)=512 totalMemory(MiB)=34 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Old Generation 
+CICompilerCount=3 ConcGCThreads=1 ParallelGCThreads=4 UseG1GC=true UseSerialGC=false 
+=== JDK 17 --cpu-shares=4096 (no quota, like a K8s request of 4 CPUs without a limit)
+157 max 100000 availableProcessors=16
+=== JDK 17 --cpuset-cpus=0-2 (no quota)
+availableProcessors=3
+commonPool.parallelism=2
+gc=G1 Young Generation
+gc=G1 Old Generation
+=== JDK 21 --cpus=0.5 --memory=2g -Xlog:gc*:stdout (first lines)
+[0.004s][info][gc     ] Using Serial
+[0.004s][info][gc,init] CPUs: 16 total, 1 available
+[0.004s][info][gc,init] Memory: 2048M
+[0.004s][info][gc,init] Heap Min Capacity: 8M
+[0.004s][info][gc,init] Heap Initial Capacity: 32M
+[0.004s][info][gc,init] Heap Max Capacity: 512M
+=== JDK 21 --cpus=2 --memory=2g -Xlog:gc*
+[0.004s][info][gc     ] Using G1
+[0.006s][info][gc,init] CPUs: 16 total, 2 available
+[0.006s][info][gc,init] Memory: 2048M
+[0.006s][info][gc,init] Heap Min Capacity: 8M
+[0.006s][info][gc,init] Heap Initial Capacity: 32M
+[0.006s][info][gc,init] Heap Max Capacity: 512M
+[0.006s][info][gc,init] Parallel Workers: 2
+[0.006s][info][gc,init] Concurrent Workers: 1
+=== JDK 21 --cpus=0.5 -XX:ActiveProcessorCount=4
+java.version=21.0.13.1 availableProcessors=4 maxMemory(MiB)=512 totalMemory(MiB)=34 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+CICompilerCount=3 ConcGCThreads=1 ParallelGCThreads=4 UseG1GC=true UseSerialGC=false 
+=== JDK 21 --cpu-shares=4096 (no quota, like a K8s request of 4 CPUs without a limit)
+157 max 100000 availableProcessors=16
+=== JDK 21 --cpuset-cpus=0-2 (no quota)
+availableProcessors=3
+commonPool.parallelism=2
+gc=G1 Young Generation
+gc=G1 Concurrent GC
+gc=G1 Old Generation
+=== JDK 25 --cpus=0.5 --memory=2g -Xlog:gc*:stdout (first lines)
+[0.005s][info][gc     ] Using Serial
+[0.005s][info][gc,init] CPUs: 16 total, 1 available
+[0.005s][info][gc,init] Memory: 2048M
+[0.005s][info][gc,init] Heap Min Capacity: 8M
+[0.005s][info][gc,init] Heap Initial Capacity: 32M
+[0.005s][info][gc,init] Heap Max Capacity: 512M
+=== JDK 25 --cpus=2 --memory=2g -Xlog:gc*
+[0.005s][info][gc     ] Using G1
+[0.006s][info][gc,init] CPUs: 16 total, 2 available
+[0.006s][info][gc,init] Memory: 2048M
+[0.006s][info][gc,init] Heap Min Capacity: 8M
+[0.006s][info][gc,init] Heap Initial Capacity: 32M
+[0.006s][info][gc,init] Heap Max Capacity: 512M
+[0.006s][info][gc,init] Parallel Workers: 2
+[0.006s][info][gc,init] Concurrent Workers: 1
+=== JDK 25 --cpus=0.5 -XX:ActiveProcessorCount=4
+java.version=25.0.5.1 availableProcessors=4 maxMemory(MiB)=512 totalMemory(MiB)=34 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+CICompilerCount=3 ConcGCThreads=1 ParallelGCThreads=4 UseG1GC=true UseSerialGC=false 
+=== JDK 25 --cpu-shares=4096 (no quota, like a K8s request of 4 CPUs without a limit)
+157 max 100000 availableProcessors=16
+=== JDK 25 --cpuset-cpus=0-2 (no quota)
+availableProcessors=3
+commonPool.parallelism=2
+gc=G1 Young Generation
+gc=G1 Concurrent GC
+gc=G1 Old Generation

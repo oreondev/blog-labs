@@ -1,0 +1,21 @@
+# kubectl patch deploy fastapi-demo --type=strategic --patch-file k8s/otel-patch.yaml
+spec:
+  template:
+    spec:
+      containers:
+      - name: app
+        args: ["opentelemetry-instrument",
+               "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000",
+               "--workers", "1", "--timeout-graceful-shutdown", "15"]
+        env:
+        - {name: STARTUP_SECONDS, value: "10"}
+        - {name: OTEL_SERVICE_NAME, value: fastapi-demo}
+        - {name: OTEL_RESOURCE_ATTRIBUTES, value: "deployment.environment.name=lab"}
+        - {name: OTEL_EXPORTER_OTLP_ENDPOINT, value: "http://otel-collector:4317"}
+        - {name: OTEL_EXPORTER_OTLP_PROTOCOL, value: grpc}
+        - {name: OTEL_TRACES_EXPORTER, value: otlp}
+        - {name: OTEL_METRICS_EXPORTER, value: otlp}
+        - {name: OTEL_LOGS_EXPORTER, value: none}
+        - {name: OTEL_PYTHON_FASTAPI_EXCLUDED_URLS, value: "healthz,readyz"}
+        - {name: OTEL_PYTHON_ASGI_EXCLUDE_SPANS, value: "send,receive"}
+        - {name: OTEL_SEMCONV_STABILITY_OPT_IN, value: http}

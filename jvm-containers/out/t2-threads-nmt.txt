@@ -1,0 +1,41 @@
+=== JDK 25 ThreadHog 512m MaxRAMPercentage=75 -Xss1m (last NMT snapshot before exit)
+memory.current(before jcmd)=104714240
+Total: reserved=3523489KB, committed=421981KB
+-                 Java Heap (reserved=393216KB, committed=8192KB)
+-                     Class (reserved=1049083KB, committed=635KB)
+-                    Thread (reserved=1742086KB, committed=383110KB)
+                            (threads #1707)
+                            (stack: reserved=1735688KB, committed=376712KB, peak=376712KB)
+-                      Code (reserved=247782KB, committed=7642KB)
+-                        GC (reserved=1284KB, committed=36KB)
+-        Shared class space (reserved=16384KB, committed=13928KB, readonly=0KB)
+memory.current(after jcmd)=504729600
+threads=2000
+ExitCode=137 OOMKilled=true
+=== JDK 21 ThreadHog 512m MaxRAMPercentage=75 -Xss1m (last NMT snapshot before exit)
+memory.current(before jcmd)=87592960
+Total: reserved=3572823KB, committed=429643KB
+-                 Java Heap (reserved=393216KB, committed=8192KB)
+-                     Class (reserved=1049116KB, committed=668KB)
+-                    Thread (reserved=1791714KB, committed=392074KB)
+                            (threads #1744)
+                            (stack: reserved=1785856KB, committed=386216KB, peak=386216KB)
+-                      Code (reserved=247747KB, committed=7611KB)
+-                        GC (reserved=1294KB, committed=38KB)
+-        Shared class space (reserved=16384KB, committed=12924KB, readonly=0KB)
+memory.current(after jcmd)=495509504
+threads=2000
+ExitCode=137 OOMKilled=true
+=== JDK 17 ThreadHog 512m MaxRAMPercentage=75 -Xss1m (last NMT snapshot before exit)
+memory.current(before jcmd)=84578304
+Total: reserved=3600842KB, committed=434054KB
+-                 Java Heap (reserved=393216KB, committed=8192KB)
+-                     Class (reserved=1049120KB, committed=672KB)
+-                    Thread (reserved=1820777KB, committed=398301KB)
+                            (stack: reserved=1815552KB, committed=393076KB)
+-                      Code (reserved=247740KB, committed=7604KB)
+-                        GC (reserved=1294KB, committed=42KB)
+-        Shared class space (reserved=16384KB, committed=12084KB)
+memory.current(after jcmd)=477999104
+threads=2000
+ExitCode=137 OOMKilled=true

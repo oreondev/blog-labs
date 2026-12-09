@@ -1,0 +1,51 @@
+#0 building with "uvlab" instance using docker-container driver
+
+#1 [internal] load build definition from Dockerfile.pip
+#1 transferring dockerfile: 290B done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.4s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/python:3.13-slim
+#4 DONE 0.5s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 85B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 786B done
+#6 DONE 0.0s
+
+#7 [1/5] FROM docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#7 resolve docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 0.0s done
+#7 DONE 0.0s
+
+#8 [2/5] WORKDIR /app
+#8 CACHED
+
+#9 [3/5] COPY requirements.txt .
+#9 CACHED
+
+#10 [4/5] RUN pip install -r requirements.txt
+#10 CACHED
+
+#11 [5/5] COPY src ./src
+#11 DONE 0.1s
+
+#12 exporting to docker image format
+#12 exporting layers 0.1s done
+#12 exporting manifest sha256:b98611a066c15db03fe5e7ad9288fdcf76e6f66943c05ff784e503bf1709e363 0.0s done
+#12 exporting config sha256:21c2dc2bb8b98a178565b609ddb6495a32f523d12e2b98b7d4ef584ec6af31a7 0.0s done
+#12 sending tarball
+#12 sending tarball 1.1s done
+#12 DONE 1.2s
+
+#13 importing to docker
+#13 loading layer a919e568fc01 1.40kB / 1.40kB 0.1s done
+#13 DONE 0.1s

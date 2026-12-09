@@ -1,0 +1,35 @@
+# NOT APPLIED ANYWHERE. Equivalent of the Docker runs in this lab:
+#   docker run --memory=1g --memory-swap=1g --cpus=2 ...
+# The kubelet/container runtime turns limits.memory into cgroup v2 memory.max and
+# limits.cpu into cpu.max (quota/period); requests.cpu becomes cpu.weight, which the JDK ignores.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hello-jvm
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: hello-jvm }
+  template:
+    metadata:
+      labels: { app: hello-jvm }
+    spec:
+      containers:
+        - name: app
+          image: registry.example.com/hello-jvm:1.0.0   # your own image, built on eclipse-temurin:25-jre
+          command: ["java", "-cp", "/app/classes", "Hello"]
+          env:
+            - name: JAVA_TOOL_OPTIONS
+              value: >-
+                -XX:MaxRAMPercentage=75
+                -XX:+ExitOnOutOfMemoryError
+                -XX:MaxDirectMemorySize=64m
+          ports:
+            - containerPort: 9090
+          resources:
+            requests:
+              cpu: "1"
+              memory: 1Gi
+            limits:
+              cpu: "2"        # -> cpu.max "200000 100000" -> availableProcessors=2
+              memory: 1Gi     # -> memory.max 1073741824 -> MaxHeapSize 768 MiB at 75%

@@ -1,0 +1,90 @@
+=== JDK 17 --memory=512m --cpus=1.5 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=8388608 MaxHeapSize=134217728 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=17.0.21.1 availableProcessors=2 maxMemory(MiB)=123 totalMemory(MiB)=7 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 17 --memory=512m --cpus=1.5 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=8388608 MaxHeapSize=402653184 MaxRAM=536870912 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=17.0.21.1 availableProcessors=2 maxMemory(MiB)=371 totalMemory(MiB)=7 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 17 --memory=2g --cpus=0.5 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=536870912 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=17.0.21.1 availableProcessors=1 maxMemory(MiB)=494 totalMemory(MiB)=30 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 17 --memory=2g --cpus=0.5 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=1610612736 MaxRAM=2147483648 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=17.0.21.1 availableProcessors=1 maxMemory(MiB)=1484 totalMemory(MiB)=30 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 17 --memory=1g --cpus=2 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=16777216 MaxHeapSize=268435456 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=17.0.21.1 availableProcessors=2 maxMemory(MiB)=247 totalMemory(MiB)=15 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 17 --memory=1g --cpus=2 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=16777216 MaxHeapSize=805306368 MaxRAM=1073741824 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=17.0.21.1 availableProcessors=2 maxMemory(MiB)=742 totalMemory(MiB)=15 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 17 --memory=2g --cpus=2 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=536870912 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=17.0.21.1 availableProcessors=2 maxMemory(MiB)=512 totalMemory(MiB)=34 commonPool.parallelism=1 gc=G1 Young Generation gc=G1 Old Generation 
+=== JDK 17 --memory=2g --cpus=2 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=1610612736 MaxRAM=2147483648 MaxRAMPercentage=75.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=17.0.21.1 availableProcessors=2 maxMemory(MiB)=1536 totalMemory(MiB)=34 commonPool.parallelism=1 gc=G1 Young Generation gc=G1 Old Generation 
+=== JDK 17 --memory=4g --cpus=4 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=67108864 MaxHeapSize=1073741824 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=17.0.21.1 availableProcessors=4 maxMemory(MiB)=1024 totalMemory(MiB)=66 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Old Generation 
+=== JDK 17 --memory=4g --cpus=4 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=67108864 MaxHeapSize=3221225472 MaxRAM=4294967296 MaxRAMPercentage=75.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=17.0.21.1 availableProcessors=4 maxMemory(MiB)=3072 totalMemory(MiB)=68 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Old Generation 
+=== JDK 21 --memory=512m --cpus=1.5 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=8388608 MaxHeapSize=134217728 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=21.0.13.1 availableProcessors=2 maxMemory(MiB)=123 totalMemory(MiB)=7 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 21 --memory=512m --cpus=1.5 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=8388608 MaxHeapSize=402653184 MaxRAM=536870912 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=21.0.13.1 availableProcessors=2 maxMemory(MiB)=371 totalMemory(MiB)=7 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 21 --memory=2g --cpus=0.5 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=536870912 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=21.0.13.1 availableProcessors=1 maxMemory(MiB)=494 totalMemory(MiB)=30 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 21 --memory=2g --cpus=0.5 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=1610612736 MaxRAM=2147483648 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=21.0.13.1 availableProcessors=1 maxMemory(MiB)=1484 totalMemory(MiB)=30 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 21 --memory=1g --cpus=2 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=16777216 MaxHeapSize=268435456 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=21.0.13.1 availableProcessors=2 maxMemory(MiB)=247 totalMemory(MiB)=15 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 21 --memory=1g --cpus=2 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=16777216 MaxHeapSize=805306368 MaxRAM=1073741824 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=21.0.13.1 availableProcessors=2 maxMemory(MiB)=742 totalMemory(MiB)=15 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 21 --memory=2g --cpus=2 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=536870912 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=21.0.13.1 availableProcessors=2 maxMemory(MiB)=512 totalMemory(MiB)=34 commonPool.parallelism=1 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+=== JDK 21 --memory=2g --cpus=2 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=1610612736 MaxRAM=2147483648 MaxRAMPercentage=75.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=21.0.13.1 availableProcessors=2 maxMemory(MiB)=1536 totalMemory(MiB)=34 commonPool.parallelism=1 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+=== JDK 21 --memory=4g --cpus=4 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=67108864 MaxHeapSize=1073741824 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=21.0.13.1 availableProcessors=4 maxMemory(MiB)=1024 totalMemory(MiB)=66 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+=== JDK 21 --memory=4g --cpus=4 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=67108864 MaxHeapSize=3221225472 MaxRAM=4294967296 MaxRAMPercentage=75.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=21.0.13.1 availableProcessors=4 maxMemory(MiB)=3072 totalMemory(MiB)=66 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+=== JDK 25 --memory=512m --cpus=1.5 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=8388608 MaxHeapSize=134217728 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=25.0.5.1 availableProcessors=2 maxMemory(MiB)=123 totalMemory(MiB)=7 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 25 --memory=512m --cpus=1.5 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=8388608 MaxHeapSize=402653184 MaxRAM=536870912 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=25.0.5.1 availableProcessors=2 maxMemory(MiB)=371 totalMemory(MiB)=7 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 25 --memory=2g --cpus=0.5 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=536870912 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=25.0.5.1 availableProcessors=1 maxMemory(MiB)=494 totalMemory(MiB)=30 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 25 --memory=2g --cpus=0.5 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=1610612736 MaxRAM=2147483648 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=25.0.5.1 availableProcessors=1 maxMemory(MiB)=1484 totalMemory(MiB)=30 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 25 --memory=1g --cpus=2 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=16777216 MaxHeapSize=268435456 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=25.0.5.1 availableProcessors=2 maxMemory(MiB)=247 totalMemory(MiB)=15 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 25 --memory=1g --cpus=2 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=16777216 MaxHeapSize=805306368 MaxRAM=1073741824 MaxRAMPercentage=75.000000 UseG1GC=false UseParallelGC=false UseSerialGC=true UseZGC=false 
+java.version=25.0.5.1 availableProcessors=2 maxMemory(MiB)=742 totalMemory(MiB)=15 commonPool.parallelism=1 gc=Copy gc=MarkSweepCompact 
+=== JDK 25 --memory=2g --cpus=2 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=536870912 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=25.0.5.1 availableProcessors=2 maxMemory(MiB)=512 totalMemory(MiB)=34 commonPool.parallelism=1 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+=== JDK 25 --memory=2g --cpus=2 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=33554432 MaxHeapSize=1610612736 MaxRAM=2147483648 MaxRAMPercentage=75.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=25.0.5.1 availableProcessors=2 maxMemory(MiB)=1536 totalMemory(MiB)=34 commonPool.parallelism=1 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+=== JDK 25 --memory=4g --cpus=4 opts=''
+ActiveProcessorCount=-1 InitialHeapSize=67108864 MaxHeapSize=1073741824 MaxRAM=137438953472 MaxRAMPercentage=25.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=25.0.5.1 availableProcessors=4 maxMemory(MiB)=1024 totalMemory(MiB)=66 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 
+=== JDK 25 --memory=4g --cpus=4 opts='-XX:MaxRAMPercentage=75'
+ActiveProcessorCount=-1 InitialHeapSize=67108864 MaxHeapSize=3221225472 MaxRAM=4294967296 MaxRAMPercentage=75.000000 UseG1GC=true UseParallelGC=false UseSerialGC=false UseZGC=false 
+java.version=25.0.5.1 availableProcessors=4 maxMemory(MiB)=3072 totalMemory(MiB)=66 commonPool.parallelism=3 gc=G1 Young Generation gc=G1 Concurrent GC gc=G1 Old Generation 

@@ -1,0 +1,216 @@
+2026-12-09T01:26:53.633Z	info	Traces	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "traces", "resource spans": 2, "spans": 6}
+2026-12-09T01:26:53.638Z	info	ResourceSpans #0
+Resource SchemaURL: 
+Resource attributes:
+     -> telemetry.sdk.language: Str(python)
+     -> telemetry.sdk.name: Str(opentelemetry)
+     -> telemetry.sdk.version: Str(1.46.1)
+     -> service.instance.id: Str(ff784bcb-ac4f-4008-8bbc-121c41fad41b)
+     -> deployment.environment.name: Str(lab)
+     -> service.name: Str(fastapi-demo)
+     -> telemetry.auto.version: Str(0.67b1)
+ScopeSpans #0
+ScopeSpans SchemaURL: https://opentelemetry.io/schemas/1.11.0
+InstrumentationScope opentelemetry.instrumentation.fastapi 0.67b1
+Span #0
+    Trace ID       : 13b49e04e35f8b893f885c26be85b2d3
+    Parent ID      : 5166e71f188352f4
+    ID             : 4d5d7f94b48e21c3
+    Name           : GET / http send
+    Kind           : Internal
+    Start time     : 2026-12-09 01:26:51.747797346 +0000 UTC
+    End time       : 2026-12-09 01:26:51.747846819 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> asgi.event.type: Str(http.response.start)
+     -> http.status_code: Int(200)
+Span #1
+    Trace ID       : 13b49e04e35f8b893f885c26be85b2d3
+    Parent ID      : 5166e71f188352f4
+    ID             : 30eaf5e6652a8eff
+    Name           : GET / http send
+    Kind           : Internal
+    Start time     : 2026-12-09 01:26:51.748158136 +0000 UTC
+    End time       : 2026-12-09 01:26:51.748193072 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> asgi.event.type: Str(http.response.body)
+Span #2
+    Trace ID       : 13b49e04e35f8b893f885c26be85b2d3
+    Parent ID      : 
+    ID             : 5166e71f188352f4
+    Name           : GET /
+    Kind           : Server
+    Start time     : 2026-12-09 01:26:51.746868986 +0000 UTC
+    End time       : 2026-12-09 01:26:51.748292099 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.72:8000)
+     -> net.host.port: Int(8000)
+     -> http.flavor: Str(1.1)
+     -> http.target: Str(/)
+     -> http.url: Str(http://fastapi-demo/)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+     -> http.user_agent: Str(curl/8.14.1)
+     -> net.peer.ip: Str(10.244.1.7)
+     -> net.peer.port: Int(45212)
+     -> http.route: Str(/)
+     -> http.status_code: Int(200)
+ResourceSpans #1
+Resource SchemaURL: 
+Resource attributes:
+     -> telemetry.sdk.language: Str(python)
+     -> telemetry.sdk.name: Str(opentelemetry)
+     -> telemetry.sdk.version: Str(1.46.1)
+     -> service.instance.id: Str(abcb3d70-6cfd-42ab-a2cc-8e6f3d2f646e)
+     -> deployment.environment.name: Str(lab)
+     -> service.name: Str(fastapi-demo)
+     -> telemetry.auto.version: Str(0.67b1)
+ScopeSpans #0
+ScopeSpans SchemaURL: https://opentelemetry.io/schemas/1.11.0
+InstrumentationScope opentelemetry.instrumentation.fastapi 0.67b1
+Span #0
+    Trace ID       : 44a717cb85105ce7a1a015ebd21933ee
+    Parent ID      : 285a53622589f8e1
+    ID             : c98cb6331d1982bc
+    Name           : GET /work http send
+    Kind           : Internal
+    Start time     : 2026-12-09 01:26:51.76425727 +0000 UTC
+    End time       : 2026-12-09 01:26:51.764315259 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> asgi.event.type: Str(http.response.start)
+     -> http.status_code: Int(200)
+Span #1
+    Trace ID       : 44a717cb85105ce7a1a015ebd21933ee
+    Parent ID      : 285a53622589f8e1
+    ID             : 7f2a792949ba83fc
+    Name           : GET /work http send
+    Kind           : Internal
+    Start time     : 2026-12-09 01:26:51.764638509 +0000 UTC
+    End time       : 2026-12-09 01:26:51.764661472 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> asgi.event.type: Str(http.response.body)
+Span #2
+    Trace ID       : 44a717cb85105ce7a1a015ebd21933ee
+    Parent ID      : 
+    ID             : 285a53622589f8e1
+    Name           : GET /work
+    Kind           : Server
+    Start time     : 2026-12-09 01:26:51.762049648 +0000 UTC
+    End time       : 2026-12-09 01:26:51.764747955 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.75:8000)
+     -> net.host.port: Int(8000)
+     -> http.flavor: Str(1.1)
+     -> http.target: Str(/work)
+     -> http.url: Str(http://fastapi-demo/work?rounds=1000)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+     -> http.user_agent: Str(curl/8.14.1)
+     -> net.peer.ip: Str(10.244.1.7)
+     -> net.peer.port: Int(45220)
+     -> http.route: Str(/work)
+     -> http.status_code: Int(200)
+	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "traces"}
+2026-12-09T01:26:53.839Z	info	Traces	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "traces", "resource spans": 1, "spans": 3}
+2026-12-09T01:26:53.840Z	info	ResourceSpans #0
+Resource SchemaURL: 
+Resource attributes:
+     -> telemetry.sdk.language: Str(python)
+     -> telemetry.sdk.name: Str(opentelemetry)
+     -> telemetry.sdk.version: Str(1.46.1)
+     -> service.instance.id: Str(3091e97a-e20b-46ea-8e94-f8408b316be7)
+     -> deployment.environment.name: Str(lab)
+     -> service.name: Str(fastapi-demo)
+     -> telemetry.auto.version: Str(0.67b1)
+ScopeSpans #0
+ScopeSpans SchemaURL: https://opentelemetry.io/schemas/1.11.0
+InstrumentationScope opentelemetry.instrumentation.fastapi 0.67b1
+Span #0
+    Trace ID       : e5417bbca97a156dc67092570436e329
+    Parent ID      : 38d717db9619acea
+    ID             : 4c53541ec5fa52d8
+    Name           : GET http send
+    Kind           : Internal
+    Start time     : 2026-12-09 01:26:51.77901251 +0000 UTC
+    End time       : 2026-12-09 01:26:51.779060791 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> asgi.event.type: Str(http.response.start)
+     -> http.status_code: Int(404)
+Span #1
+    Trace ID       : e5417bbca97a156dc67092570436e329
+    Parent ID      : 38d717db9619acea
+    ID             : 2f07f8de82b9e77d
+    Name           : GET http send
+    Kind           : Internal
+    Start time     : 2026-12-09 01:26:51.77934659 +0000 UTC
+    End time       : 2026-12-09 01:26:51.779365746 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> asgi.event.type: Str(http.response.body)
+Span #2
+    Trace ID       : e5417bbca97a156dc67092570436e329
+    Parent ID      : 
+    ID             : 38d717db9619acea
+    Name           : GET
+    Kind           : Server
+    Start time     : 2026-12-09 01:26:51.778493281 +0000 UTC
+    End time       : 2026-12-09 01:26:51.779448011 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> http.scheme: Str(http)
+     -> http.host: Str(10.244.1.76:8000)
+     -> net.host.port: Int(8000)
+     -> http.flavor: Str(1.1)
+     -> http.target: Str(/nope)
+     -> http.url: Str(http://fastapi-demo/nope)
+     -> http.method: Str(GET)
+     -> http.server_name: Str(fastapi-demo)
+     -> http.user_agent: Str(curl/8.14.1)
+     -> net.peer.ip: Str(10.244.1.7)
+     -> net.peer.port: Int(45224)
+     -> http.status_code: Int(404)
+	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "traces"}

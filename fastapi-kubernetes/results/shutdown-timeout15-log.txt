@@ -1,0 +1,88 @@
+2026-12-09T01:36:15.805090948Z INFO:     SIGTERM received, readiness now 503
+2026-12-09T01:36:15.853426683Z INFO:     Shutting down
+2026-12-09T01:36:15.959031441Z INFO:     Waiting for connections to close. (CTRL+C to force quit)
+2026-12-09T01:36:30.965489875Z ERROR:    Cancel 1 running task(s), timeout graceful shutdown exceeded
+2026-12-09T01:36:30.965578642Z INFO:     Waiting for application shutdown.
+2026-12-09T01:36:31.344872726Z ERROR:    Exception in ASGI application
+2026-12-09T01:36:31.344927139Z Traceback (most recent call last):
+2026-12-09T01:36:31.344940764Z   File "/app/.venv/lib/python3.14/site-packages/uvicorn/protocols/http/httptools_impl.py", line 427, in run_asgi
+2026-12-09T01:36:31.344954700Z     result = await app(  # type: ignore[func-returns-value]
+2026-12-09T01:36:31.344965481Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.344975580Z         self.scope, self.receive, self.send
+2026-12-09T01:36:31.344982543Z         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.344989486Z     )
+2026-12-09T01:36:31.344996449Z     ^
+2026-12-09T01:36:31.345003643Z   File "/app/.venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+2026-12-09T01:36:31.345010776Z     return await self.app(scope, receive, send)
+2026-12-09T01:36:31.345005055Z INFO:     10.244.1.93:47448 - "GET /work?rounds=80000000 HTTP/1.1" 500 Internal Server Error
+2026-12-09T01:36:31.345018020Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.345059458Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/applications.py", line 1226, in __call__
+2026-12-09T01:36:31.345067663Z     await self._native_telemetry(
+2026-12-09T01:36:31.345075197Z     ...<5 lines>...
+2026-12-09T01:36:31.345082040Z     )
+2026-12-09T01:36:31.345089394Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/telemetry/_asgi.py", line 289, in __call__
+2026-12-09T01:36:31.345099102Z     await app(scope, receive, send)
+2026-12-09T01:36:31.345109502Z   File "/app/.venv/lib/python3.14/site-packages/starlette/applications.py", line 96, in __call__
+2026-12-09T01:36:31.345144608Z     await self.middleware_stack(scope, receive, send)
+2026-12-09T01:36:31.345150459Z   File "/app/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+2026-12-09T01:36:31.345155468Z     await self.app(scope, receive, _send)
+2026-12-09T01:36:31.345162732Z   File "/app/.venv/lib/python3.14/site-packages/opentelemetry/instrumentation/asgi/__init__.py", line 804, in __call__
+2026-12-09T01:36:31.345169054Z     await self.app(scope, otel_receive, otel_send)
+2026-12-09T01:36:31.345176418Z   File "/app/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+2026-12-09T01:36:31.345184042Z     await self.app(scope, receive, _send)
+2026-12-09T01:36:31.345191857Z   File "/app/.venv/lib/python3.14/site-packages/opentelemetry/instrumentation/fastapi/__init__.py", line 375, in __call__
+2026-12-09T01:36:31.345198950Z     await self.app(scope, receive, send)
+2026-12-09T01:36:31.345206194Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+2026-12-09T01:36:31.345213337Z     await self.app(scope, receive, send)
+2026-12-09T01:36:31.345221533Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/_body_limit.py", line 80, in __call__
+2026-12-09T01:36:31.345229047Z     await self.app(scope, receive, send)
+2026-12-09T01:36:31.345236942Z   File "/app/.venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+2026-12-09T01:36:31.345244416Z     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+2026-12-09T01:36:31.345251479Z   File "/app/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+2026-12-09T01:36:31.345257691Z     await app(scope, receive, sender)
+2026-12-09T01:36:31.345262991Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+2026-12-09T01:36:31.345270395Z     await self.app(scope, receive, send)
+2026-12-09T01:36:31.345277809Z   File "/app/.venv/lib/python3.14/site-packages/starlette/routing.py", line 683, in __call__
+2026-12-09T01:36:31.345285062Z     await self.middleware_stack(scope, receive, send)
+2026-12-09T01:36:31.345292286Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 2965, in app
+2026-12-09T01:36:31.345299059Z     await route.handle(scope, receive, send)
+2026-12-09T01:36:31.345305511Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 1381, in handle
+2026-12-09T01:36:31.345310440Z     await super().handle(scope, receive, send)
+2026-12-09T01:36:31.345315289Z   File "/app/.venv/lib/python3.14/site-packages/starlette/routing.py", line 289, in handle
+2026-12-09T01:36:31.345320299Z     await self.app(scope, receive, send)
+2026-12-09T01:36:31.345325218Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 179, in app
+2026-12-09T01:36:31.345331189Z     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+2026-12-09T01:36:31.345338383Z   File "/app/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+2026-12-09T01:36:31.345346167Z     await app(scope, receive, sender)
+2026-12-09T01:36:31.345353381Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 165, in app
+2026-12-09T01:36:31.345360835Z     response = await f(request)
+2026-12-09T01:36:31.345367658Z                ^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.345375202Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 769, in app
+2026-12-09T01:36:31.345382035Z     raw_response = await run_endpoint_function(
+2026-12-09T01:36:31.345388938Z                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.345408795Z     ...<3 lines>...
+2026-12-09T01:36:31.345416370Z     )
+2026-12-09T01:36:31.345423233Z     ^
+2026-12-09T01:36:31.345430667Z   File "/app/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+2026-12-09T01:36:31.345438050Z     return await run_in_threadpool(
+2026-12-09T01:36:31.345445695Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.345453289Z         _run_sync_endpoint, function=dependant.call, arguments=values
+2026-12-09T01:36:31.345460773Z         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.345468027Z     )
+2026-12-09T01:36:31.345475000Z     ^
+2026-12-09T01:36:31.345480951Z   File "/app/.venv/lib/python3.14/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+2026-12-09T01:36:31.345503544Z     return await anyio.to_thread.run_sync(func)
+2026-12-09T01:36:31.345511399Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.345518853Z   File "/app/.venv/lib/python3.14/site-packages/anyio/to_thread.py", line 65, in run_sync
+2026-12-09T01:36:31.345526317Z     return await get_async_backend().run_sync_in_worker_thread(
+2026-12-09T01:36:31.345534071Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.345541666Z         func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+2026-12-09T01:36:31.345549210Z         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-09T01:36:31.345557175Z     )
+2026-12-09T01:36:31.345565210Z     ^
+2026-12-09T01:36:31.345573786Z   File "/app/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+2026-12-09T01:36:31.345635893Z     return await future
+2026-12-09T01:36:31.345651753Z            ^^^^^^^^^^^^
+2026-12-09T01:36:31.345659658Z asyncio.exceptions.CancelledError: Task cancelled, timeout graceful shutdown exceeded
+2026-12-09T01:36:31.347163669Z INFO:     Application shutdown complete.
+2026-12-09T01:36:31.347190720Z INFO:     Finished server process [1]

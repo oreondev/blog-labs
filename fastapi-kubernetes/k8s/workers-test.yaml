@@ -1,0 +1,51 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: workers-1}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: workers-1}}
+  template:
+    metadata: {labels: {app: workers-1}}
+    spec:
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+      - name: app
+        image: fastapi-demo:0.1.0
+        args: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]
+        env: [{name: STARTUP_SECONDS, value: "1"}]
+        resources: {requests: {cpu: 100m, memory: 64Mi}, limits: {memory: 1Gi}}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: workers-2}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: workers-2}}
+  template:
+    metadata: {labels: {app: workers-2}}
+    spec:
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+      - name: app
+        image: fastapi-demo:0.1.0
+        args: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "2"]
+        env: [{name: STARTUP_SECONDS, value: "1"}]
+        resources: {requests: {cpu: 100m, memory: 64Mi}, limits: {memory: 1Gi}}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: workers-4}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: workers-4}}
+  template:
+    metadata: {labels: {app: workers-4}}
+    spec:
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+      - name: app
+        image: fastapi-demo:0.1.0
+        args: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]
+        env: [{name: STARTUP_SECONDS, value: "1"}]
+        resources: {requests: {cpu: 100m, memory: 64Mi}, limits: {memory: 1Gi}}

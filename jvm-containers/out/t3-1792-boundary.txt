@@ -1,0 +1,4 @@
+== JDK25 --cpus=2 --memory=1791m
+[0.003s][info][gc] Using Serial
+== JDK25 --cpus=2 --memory=1792m
+[0.004s][info][gc] Using G1

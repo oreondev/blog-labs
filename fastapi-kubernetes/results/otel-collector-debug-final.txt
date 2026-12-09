@@ -1,0 +1,41 @@
+2026-12-09T01:31:48.129Z	info	Traces	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "traces", "resource spans": 1, "spans": 1}
+2026-12-09T01:31:48.129Z	info	ResourceSpans #0
+Resource SchemaURL: 
+Resource attributes:
+     -> telemetry.sdk.language: Str(python)
+     -> telemetry.sdk.name: Str(opentelemetry)
+     -> telemetry.sdk.version: Str(1.46.1)
+     -> service.instance.id: Str(87b5d7ee-11a7-43f8-b9f1-3276d7bc038d)
+     -> deployment.environment.name: Str(lab)
+     -> service.name: Str(fastapi-demo)
+     -> telemetry.auto.version: Str(0.67b1)
+ScopeSpans #0
+ScopeSpans SchemaURL: https://opentelemetry.io/schemas/1.21.0
+InstrumentationScope opentelemetry.instrumentation.fastapi 0.67b1
+Span #0
+    Trace ID       : 74d37eae2a9a462dbbf541f9e9845b94
+    Parent ID      : 
+    ID             : 09ef37377bba09c1
+    Name           : GET /work
+    Kind           : Server
+    Start time     : 2026-12-09 01:31:47.570795288 +0000 UTC
+    End time       : 2026-12-09 01:31:47.572844918 +0000 UTC
+    Status code    : Unset
+    Status message : 
+    DroppedAttributesCount: 0
+    DroppedEventsCount: 0
+    DroppedLinksCount: 0
+Attributes:
+     -> url.scheme: Str(http)
+     -> server.address: Str(10.244.1.89:8000)
+     -> server.port: Int(8000)
+     -> network.protocol.version: Str(1.1)
+     -> url.path: Str(/work)
+     -> url.query: Str(rounds=1000)
+     -> http.request.method: Str(GET)
+     -> user_agent.original: Str(curl/8.14.1)
+     -> client.address: Str(10.244.1.7)
+     -> client.port: Int(38242)
+     -> http.route: Str(/work)
+     -> http.response.status_code: Int(200)
+	{"resource": {"service.instance.id": "bc80493c-b9c2-433a-8160-ded9e7d4a66f", "service.name": "otelcol-contrib", "service.version": "0.166.0"}, "otelcol.component.id": "debug", "otelcol.component.kind": "exporter", "otelcol.signal": "traces"}
